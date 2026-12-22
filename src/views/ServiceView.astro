@@ -1,0 +1,98 @@
+---
+// Strona usługi: dwie formy obok siebie (1:1 i para, plan i opieka, konsultacja i jadłospis),
+// przebieg jako oś czasu z godzinami, szczegóły w wierszach tekstu ze zdjęciem.
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import PageHead from '@components/pulse/PageHead.astro';
+import NextStep from '@components/pulse/NextStep.astro';
+import PulseIcon from '@components/pulse/PulseIcon.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+
+const serviceViews = {
+  'service-one': 'servicesServiceOnePage',
+  'service-two': 'servicesServiceTwoPage',
+  'service-three': 'servicesServiceThreePage',
+} as const;
+
+interface Props {
+  service: keyof typeof serviceViews;
+}
+
+type Link = { label: string; href: string };
+type ServicePage = {
+  facts?: { label: string; value: string }[];
+  options?: { title: string; items: { name: string; price: string; period: string; points: string[] }[] };
+  flow?: { title: string; items: { time: string; title: string; text: string }[] };
+  next?: { title: string; text: string; primary: Link; secondary?: Link };
+};
+
+const locale = getLocale(Astro);
+const content = getContent(locale);
+const { servicesPage } = content;
+const base = content[serviceViews[Astro.props.service]];
+const page = base as typeof base & ServicePage;
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHead
+    title={page.title}
+    lead={page.lead}
+    crumbs={[{ label: servicesPage.label, href: routePath('services', locale) }, { label: page.label }]}
+    image={page.heroImage}
+    facts={page.facts}
+  />
+
+  {page.options && (
+    <section class="p-options" aria-labelledby="options-title">
+      <div class="p-wrap p-options__grid">
+        <h2 class="p-h2" id="options-title">{page.options.title}</h2>
+        {page.options.items.map((item) => (
+          <article class="p-option">
+            <h3 class="p-option__name">{item.name}</h3>
+            <p class="p-option__price">{item.price} <span>{item.period}</span></p>
+            <ul class="p-option__list">
+              {item.points.map((point) => <li><PulseIcon name="check" /><span>{point}</span></li>)}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {page.flow && (
+    <section class="p-flow" aria-labelledby="flow-title">
+      <div class="p-wrap p-flow__grid">
+        <h2 class="p-h2" id="flow-title">{page.flow.title}</h2>
+        <ol class="p-flow__list">
+          {page.flow.items.map((item) => (
+            <li class="p-flow__item">
+              <span class="p-flow__time">{item.time}</span>
+              <div>
+                <h3 class="p-flow__title">{item.title}</h3>
+                <p class="p-flow__text">{item.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  {page.sections.length > 0 && (
+    <section class="p-details">
+      <div class="p-wrap p-details__list">
+        {page.sections.map((block) => (
+          <article class:list={['p-detail', block.image && 'has-media']}>
+            <h2 class="p-detail__title">{block.heading}</h2>
+            <p class="p-detail__body">{block.body}</p>
+            {block.image && <figure class="p-detail__media"><img src={block.image.src} alt={block.image.alt} loading="lazy" decoding="async" /></figure>}
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {page.next && <NextStep {...page.next} />}
+</Layout>

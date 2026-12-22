@@ -1,0 +1,23 @@
+{
+  "title": "Dwie osoby. Jeden plan dopasowany do Ciebie.",
+  "description": "Anna prowadzi treningi, a Michał pomaga uporządkować codzienne jedzenie. Zaczynamy od tego, ile masz czasu i co chcesz zmienić.",
+  "image": {
+    "src": "/images/demo/team.webp",
+    "alt": "Trenerka Anna i dietetyk Michał w studiu Pulse",
+    "placeholder": "Kadr: zespół przy wejściu do studia"
+  },
+  "stats": [
+    {
+      "value": "1:1",
+      "label": "indywidualna uwaga podczas treningu"
+    },
+    {
+      "value": "60 min",
+      "label": "czas jednego treningu personalnego"
+    },
+    {
+      "value": "PLN",
+      "label": "ceny brutto, znane przed startem"
+    }
+  ]
+}

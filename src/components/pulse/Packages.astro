@@ -1,0 +1,66 @@
+---
+// Pakiety jako plan tygodni, a nie trzy kolumny cennika: każdy wiersz pokazuje, co dzieje się w kolejnych tygodniach.
+// H2 zostaje pierwszą komórką układu sekcji.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import PulseIcon from './PulseIcon.astro';
+
+const locale = getLocale(Astro);
+const { packages } = getContent(locale);
+// Liczba dużym krojem, waluta mniejszym obok, żeby „PLN 760” i „760 zł” wyglądały tak samo.
+const splitPrice = (price: string) => {
+  const amount = price.match(/\d[\d\s]*/)?.[0].trim() ?? price;
+  return { amount, currency: price.replace(amount, '').trim() };
+};
+const labels = locale === 'pl'
+  ? { meetings: 'Spotkania', contact: 'Między spotkaniami', session: 'Spotkanie z nami', self: 'Praca z planem' }
+  : { meetings: 'Sessions', contact: 'Between sessions', session: 'Session with us', self: 'On your own, with the plan' };
+---
+
+<section class="p-packages p-light-scope" id="packages" aria-labelledby="packages-title">
+  <div class="p-wrap p-packages__grid">
+    <div class="p-packages__intro">
+      <h2 class="p-h2" id="packages-title">{packages.title}</h2>
+      <ul class="p-packages__legend">
+        <li><span class="p-mark is-session" aria-hidden="true"></span>{labels.session}</li>
+        <li><span class="p-mark is-self" aria-hidden="true"></span>{labels.self}</li>
+      </ul>
+      <div class="p-packages__singles">
+        <p>{packages.singles.text}</p>
+        <p><a class="p-link" href={packages.singles.link.href}>{packages.singles.link.label}</a></p>
+      </div>
+    </div>
+    <div class="p-packages__list">
+      {packages.items.map((item) => (
+        <article class:list={['p-package', item.featured && 'is-featured']}>
+          <div class="p-package__head">
+            {item.badge && <p class="p-package__badge">{item.badge}</p>}
+            <h3 class="p-package__name">{item.name}</h3>
+            <p class="p-package__price">
+              <span class="sr-only">{item.price}</span>
+              <span aria-hidden="true">{splitPrice(item.price).amount}</span>
+              <span class="p-package__currency" aria-hidden="true">{splitPrice(item.price).currency}</span>
+            </p>
+            <span class="p-package__period">{item.period}</span>
+          </div>
+          <ol class="p-package__steps" style={`--steps: ${item.steps.length}`}>
+            {item.steps.map((step, index) => (
+              <li class:list={['p-step', `is-${step.kind}`]} style={`--i: ${index}`}>
+                <span class="p-step__label">{step.label}</span>
+                <span class="p-mark" aria-hidden="true"></span>
+                <span class="sr-only">{labels[step.kind]}:</span>
+                <span class="p-step__text">{step.text}</span>
+              </li>
+            ))}
+          </ol>
+          <dl class="p-package__facts">
+            <div><dt>{labels.meetings}</dt><dd>{item.meetings}</dd></div>
+            <div><dt>{labels.contact}</dt><dd>{item.contact}</dd></div>
+          </dl>
+          {item.note && <p class="p-package__note">{item.note}</p>}
+          <a class:list={['p-btn', !item.featured && 'p-btn--ghost']} href={item.cta.href}>{item.cta.label}<PulseIcon name="arrow" /></a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

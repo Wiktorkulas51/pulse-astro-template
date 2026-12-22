@@ -1,0 +1,90 @@
+{
+  "about": "Training that fits your week. Pulse Training Studio is a small studio in Warsaw: one-to-one training, partner sessions, online plans and nutrition.",
+  "contactTitle": "Studio",
+  "copyrightText": "All rights reserved.",
+  "attribution": {
+    "label": "Built by WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Created by",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Quick links and documents",
+    "legalDocs": "Legal documents"
+  },
+  "columns": [
+    {
+      "title": "Services",
+      "links": [
+        {
+          "label": "All services",
+          "href": "/services/"
+        },
+        {
+          "label": "Personal training",
+          "href": "/services/personal-training/"
+        },
+        {
+          "label": "Online training",
+          "href": "/services/online-training/"
+        },
+        {
+          "label": "Nutrition",
+          "href": "/services/nutrition/"
+        }
+      ]
+    },
+    {
+      "title": "Studio",
+      "links": [
+        {
+          "label": "Schedule",
+          "href": "/#schedule"
+        },
+        {
+          "label": "Stories",
+          "href": "/transformations/"
+        },
+        {
+          "label": "About us",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Documents",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy-policy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Terms of Service",
+      "href": "/terms/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/cookies/"
+    }
+  ]
+}

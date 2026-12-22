@@ -1,0 +1,108 @@
+{
+  "seo": {
+    "title": "1:1 personal training in Warsaw | Pulse Training Studio",
+    "description": "One-to-one personal training, partner sessions and the Pulse monthly package in Warsaw. See the session scope, the first-session plan and gross prices."
+  },
+  "label": "Personal training",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "You do not need to be fit for your first session.",
+  "lead": "Anna guides you through the exercises and helps you find a pace you can come back to. Train alone with the trainer or come with someone close to you.",
+  "facts": [
+    { "label": "Time", "value": "60 min" },
+    { "label": "Price", "value": "from PLN 200" },
+    { "label": "Coach", "value": "Anna" }
+  ],
+  "options": {
+    "title": "One-to-one or in a pair?",
+    "items": [
+      {
+        "name": "Personal training 1:1",
+        "price": "PLN 200",
+        "period": "per 60 min",
+        "points": [
+          "Full attention from the trainer for the whole session",
+          "A plan matched to your pace",
+          "A time slot arranged individually"
+        ]
+      },
+      {
+        "name": "Partner training",
+        "price": "PLN 280",
+        "period": "for two people, 60 min",
+        "points": [
+          "Works out to PLN 140 per person",
+          "A shared time slot and a separate choice of exercises",
+          "A good fit for two people who want to train together"
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "title": "The first session minute by minute",
+    "items": [
+      {
+        "time": "0 to 10 min",
+        "title": "Check-in",
+        "text": "Anna asks how you feel, what your week looks like and what you expect from training."
+      },
+      {
+        "time": "10 to 25 min",
+        "title": "Warm-up",
+        "text": "A short warm-up and the first movements without extra load."
+      },
+      {
+        "time": "25 to 45 min",
+        "title": "Learning the exercises",
+        "text": "Anna shows the technique of three or four exercises and matches the load to you."
+      },
+      {
+        "time": "45 to 55 min",
+        "title": "Main part",
+        "text": "Your first set at your own pace, with rest breaks and questions."
+      },
+      {
+        "time": "55 to 60 min",
+        "title": "Summary",
+        "text": "You agree what to do before the next session and when you meet again."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Changing a time",
+      "body": "You can move a session free of charge up to 24 hours before it. A later change means that session is charged, so let us know early."
+    },
+    {
+      "heading": "What to bring",
+      "body": "Comfortable clothes, flat-soled shoes, a bottle of water and a towel. You do not need your own equipment for the first sessions, because the studio has what you need."
+    },
+    {
+      "heading": "Partner training in practice",
+      "body": "Two people train at the same time, but each has a separate choice of exercises and load. Anna moves between the stations and corrects technique before anyone adds weight.",
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Two people do exercises together in the Pulse studio"
+      }
+    }
+  ],
+  "next": {
+    "title": "Start with one session.",
+    "text": "Pick a free time in the schedule, and we will agree the rest on the spot.",
+    "primary": {
+      "label": "Pick a time from the schedule",
+      "href": "/#schedule"
+    },
+    "secondary": {
+      "label": "Compare all formats",
+      "href": "/services/"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/personal-training.webp",
+    "alt": "Trainer Anna watches a woman do a squat with a light weight"
+  },
+  "cta": {
+    "label": "Book your first session",
+    "href": "/#first-session"
+  }
+}

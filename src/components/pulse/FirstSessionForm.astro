@@ -1,0 +1,68 @@
+---
+// Formularz pierwszego treningu, wspólny dla strony głównej i kontaktu. Termin przychodzi z grafiku
+// (scripts/pulse.ts), cel to 4 duże przyciski. Waliduje lokalnie i nie wysyła danych; bez checkboxa zgody.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import PulseIcon from './PulseIcon.astro';
+
+const { firstSession: form } = getContent(getLocale(Astro));
+const [consentBefore, consentAfter] = form.consentNote.split(form.privacyLabel);
+---
+
+<form class="p-form" novalidate data-first-form data-required-error={form.requiredError}>
+  <div class="p-picked" data-picked>
+    <div>
+      <span class="p-picked__label">{form.selectedLabel}</span>
+      <span class="p-picked__value is-empty" data-picked-value data-empty={form.emptySelection}>{form.emptySelection}</span>
+    </div>
+    <a href={form.changeHref}>{form.changeLabel}</a>
+    <input type="hidden" name="slot" value="" data-picked-input />
+  </div>
+
+  <fieldset class="p-fieldset">
+    <legend>{form.goalLegend}</legend>
+    <div class="p-goals">
+      {form.goals.map((goal, index) => (
+        <label class="p-choice">
+          <input type="radio" name="goal" value={goal.value} checked={index === 0} />
+          <span>{goal.label}</span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+
+  <div class="p-fields">
+    <div class="p-field">
+      <label class="p-label" for="first-name">{form.fields.name.label}</label>
+      <input class="p-input" id="first-name" name="name" autocomplete="given-name" placeholder={form.fields.name.placeholder} required aria-describedby="first-name-error" />
+      <p class="p-error" id="first-name-error" aria-live="polite"></p>
+    </div>
+    <div class="p-field">
+      <label class="p-label" for="first-contact">{form.fields.contact.label}</label>
+      <input class="p-input" id="first-contact" name="contact" autocomplete="tel" placeholder={form.fields.contact.placeholder} required aria-describedby="first-contact-error" />
+      <p class="p-error" id="first-contact-error" aria-live="polite"></p>
+    </div>
+    <fieldset class="p-fieldset p-field--wide">
+      <legend>{form.fields.experience.label}</legend>
+      <div class="p-segment">
+        {form.fields.experience.options.map((option, index) => (
+          <label class="p-choice">
+            <input type="radio" name="experience" value={option} checked={index === 0} />
+            <span>{option}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+    <div class="p-field p-field--wide">
+      <label class="p-label" for="first-message">{form.fields.message.label}</label>
+      <textarea class="p-input" id="first-message" name="message" rows="4" placeholder={form.fields.message.placeholder}></textarea>
+    </div>
+  </div>
+
+  <p class="p-consent">{consentBefore}<a href={form.privacyHref}>{form.privacyLabel}</a>{consentAfter}</p>
+  <button class="p-btn" type="submit">{form.submitLabel}<PulseIcon name="arrow" /></button>
+  <div class="p-success" role="status" hidden data-first-success>
+    <h2>{form.successTitle}</h2>
+    <p>{form.successText}</p>
+  </div>
+</form>

@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Online training plans and coaching | Pulse Training Studio",
+    "description": "Pulse online training: a four-week exercise plan for PLN 249 gross, or online coaching for PLN 399 gross with a review every week and no automatic renewal."
+  },
+  "label": "Online training",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "Your plan. Your place to train.",
+  "lead": "At home, on the road or at the gym. Anna builds the plan around the equipment you have, your time and your experience, with clear exercise instructions.",
+  "facts": [
+    { "label": "Duration", "value": "4 weeks" },
+    { "label": "Price", "value": "from PLN 249" },
+    { "label": "Contact", "value": "on working days" }
+  ],
+  "options": {
+    "title": "Plan or coaching?",
+    "items": [
+      {
+        "name": "Online training plan",
+        "price": "PLN 249",
+        "period": "for 4 weeks",
+        "points": [
+          "A four-week exercise plan",
+          "Instructions and technique tips",
+          "One update after a review"
+        ]
+      },
+      {
+        "name": "Online coaching",
+        "price": "PLN 399",
+        "period": "for 4 weeks",
+        "points": [
+          "A plan and four weekly reviews",
+          "Exercise changes during the package",
+          "No automatic renewal"
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "title": "How the plan and coaching work",
+    "items": [
+      {
+        "time": "Day 1",
+        "title": "Introductory conversation",
+        "text": "Up to 30 minutes to set your goal, weekly time and equipment. You know what the plan will include."
+      },
+      {
+        "time": "Days 2 to 3",
+        "title": "Your four-week plan",
+        "text": "Anna builds the exercises around your equipment and time, with instructions for each movement."
+      },
+      {
+        "time": "Week 1",
+        "title": "First exercises",
+        "text": "You send questions on working days and get a reply within two working days."
+      },
+      {
+        "time": "Week 4",
+        "title": "Review and next step",
+        "text": "You decide whether to continue with a new plan, change the load or take a break. In coaching, reviews take place every week."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Contact hours",
+      "body": "Send questions about your plan on working days and get a reply within two working days. We do not run a chat around the clock, so urgent matters go to us during studio hours, from 7:00 am to 9:00 pm on weekdays."
+    },
+    {
+      "heading": "How corrections work",
+      "body": "Each week we check what you managed to do and which exercises are hard. In coaching, changes come with every review; in the plan, with the single update after the review.",
+      "image": {
+        "src": "/images/demo/monthly-coaching.webp",
+        "alt": "A plan review at a small table with notes"
+      }
+    },
+    {
+      "heading": "Equipment at home",
+      "body": "We match the plan to what you have: dumbbells, bands, a chair or just your own body weight. You do not need to buy equipment before you start, and if something is worth adding, we say so clearly."
+    }
+  ],
+  "next": {
+    "title": "Start with one session.",
+    "text": "Pick a free time in the schedule, and we will build your plan after the first conversation.",
+    "primary": {
+      "label": "Pick a time from the schedule",
+      "href": "/#schedule"
+    },
+    "secondary": {
+      "label": "Compare all formats",
+      "href": "/services/"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/online-training.webp",
+    "alt": "A woman unrolls an exercise mat at home with a laptop nearby"
+  },
+  "cta": {
+    "label": "Book your first session",
+    "href": "/#first-session"
+  }
+}

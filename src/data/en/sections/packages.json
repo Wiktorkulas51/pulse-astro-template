@@ -1,0 +1,111 @@
+{
+  "title": "Three packages, clear prices.",
+  "items": [
+    {
+      "name": "Online plan",
+      "price": "PLN 249",
+      "period": "for 4 weeks",
+      "meetings": "1 video call to start",
+      "contact": "Questions by chat on working days",
+      "steps": [
+        {
+          "label": "Week 1",
+          "kind": "session",
+          "text": "Video call and a four-week plan"
+        },
+        {
+          "label": "Week 2",
+          "kind": "self",
+          "text": "Exercises with instructions and technique tips"
+        },
+        {
+          "label": "Week 3",
+          "kind": "self",
+          "text": "Exercises, questions by chat"
+        },
+        {
+          "label": "Week 4",
+          "kind": "self",
+          "text": "Review and plan update"
+        }
+      ],
+      "cta": {
+        "label": "Choose the online plan",
+        "href": "/services/online-training/"
+      },
+      "featured": false
+    },
+    {
+      "name": "A month with Pulse",
+      "price": "PLN 760",
+      "period": "for 4 weeks",
+      "meetings": "4 one-to-one sessions, 60 min each",
+      "contact": "Contact between sessions on working days",
+      "steps": [
+        {
+          "label": "Week 1",
+          "kind": "session",
+          "text": "One-to-one session and a plan between sessions"
+        },
+        {
+          "label": "Week 2",
+          "kind": "session",
+          "text": "One-to-one session and a weekly review"
+        },
+        {
+          "label": "Week 3",
+          "kind": "session",
+          "text": "One-to-one session and a weekly review"
+        },
+        {
+          "label": "Week 4",
+          "kind": "session",
+          "text": "One-to-one session and a monthly review"
+        }
+      ],
+      "note": "Free rescheduling up to 24 hours before a session.",
+      "cta": {
+        "label": "Start the month",
+        "href": "/#first-session"
+      },
+      "featured": true,
+      "badge": "Most often chosen"
+    },
+    {
+      "name": "Consultation and meal plan",
+      "price": "PLN 450",
+      "period": "one-time",
+      "meetings": "60 min with Michał",
+      "contact": "Questions about the meal plan on working days",
+      "steps": [
+        {
+          "label": "Day 1",
+          "kind": "session",
+          "text": "Nutrition consultation, 60 min"
+        },
+        {
+          "label": "Week 1",
+          "kind": "self",
+          "text": "Seven-day meal plan with a shopping list"
+        },
+        {
+          "label": "After a week",
+          "kind": "self",
+          "text": "One adjustment to your preferences"
+        }
+      ],
+      "cta": {
+        "label": "Choose the consultation",
+        "href": "/services/nutrition/"
+      },
+      "featured": false
+    }
+  ],
+  "singles": {
+    "text": "A single one-to-one session costs PLN 200, and a partner session costs PLN 280 for two people. Both last 60 minutes.",
+    "link": {
+      "label": "Compare all formats",
+      "href": "/services/"
+    }
+  }
+}

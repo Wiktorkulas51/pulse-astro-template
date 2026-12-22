@@ -1,0 +1,71 @@
+---
+// Kontakt: formularz pierwszego treningu (ten sam co na stronie głównej), obok dane studia,
+// grafik w skrócie (wolne terminy w każdym dniu) i dojazd.
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import PageHead from '@components/pulse/PageHead.astro';
+import FirstSessionForm from '@components/pulse/FirstSessionForm.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+type ContactPage = {
+  directions?: { title: string; items: { label: string; text: string }[] };
+  scheduleSummary?: { title: string; text: string; link: { label: string; href: string } };
+};
+
+const locale = getLocale(Astro);
+const { contactPage, company, schedule } = getContent(locale);
+const page = contactPage as typeof contactPage & ContactPage;
+const card = page.contactCard;
+const phoneHref = `tel:${company.phone.replace(/\s+/g, '')}`;
+const freeLabel = locale === 'pl' ? 'wolne' : 'free';
+const perDay = schedule.days.map((day) => ({
+  ...day,
+  free: schedule.slots.filter((slot) => slot.day === day.id && !slot.taken).length,
+}));
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHead title={page.title} lead={page.lead} crumbs={[{ label: page.label }]} image={page.heroImage} />
+  <section class="p-contact">
+    <div class="p-wrap p-contact__grid">
+      <FirstSessionForm />
+      <aside class="p-contact__side">
+        <div class="p-contact__block">
+          <h2 class="p-contact__title">{card?.title ?? company.fullName}</h2>
+          <address class="p-footer__contact">
+            <span>{company.address}, {company.zipCode} {company.city}</span>
+            <a href={phoneHref}>{company.phone}</a>
+            <a href={`mailto:${company.email}`}>{company.email}</a>
+          </address>
+          <p class="p-footer__hours">{company.hours}</p>
+        </div>
+
+        {page.scheduleSummary && (
+          <div class="p-contact__block">
+            <h2 class="p-contact__title">{page.scheduleSummary.title}</h2>
+            <p class="p-contact__text">{page.scheduleSummary.text}</p>
+            <ul class="p-mini-week">
+              {perDay.map((day) => (
+                <li>
+                  <span>{day.label}</span>
+                  <span class="p-mini-week__count">{day.free} {freeLabel}</span>
+                </li>
+              ))}
+            </ul>
+            <a class="p-link" href={page.scheduleSummary.link.href}>{page.scheduleSummary.link.label}</a>
+          </div>
+        )}
+
+        {page.directions && (
+          <div class="p-contact__block">
+            <h2 class="p-contact__title">{page.directions.title}</h2>
+            <dl class="p-qa">
+              {page.directions.items.map((item) => <div><dt>{item.label}</dt><dd>{item.text}</dd></div>)}
+            </dl>
+          </div>
+        )}
+      </aside>
+    </div>
+  </section>
+</Layout>

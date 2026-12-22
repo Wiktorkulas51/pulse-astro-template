@@ -1,0 +1,60 @@
+{
+  "submitLabel": "Send request",
+  "submittingLabel": "Sending...",
+  "loadingTitle": "Sending your request",
+  "loadingMessage": "This will take a moment.",
+  "successTitle": "Thank you, your request has arrived.",
+  "errorTitle": "We could not send it",
+  "resetLabel": "Send another request",
+  "retryLabel": "Try again",
+  "successMessage": "We will call back on a working day to confirm the time.",
+  "errorMessage": "We could not send your request. Please try again in a moment or call the studio.",
+  "networkError": "No connection to the server. Check your internet and try again.",
+  "privacyNote": "Please do not enter health details. We will talk about health at the first session.",
+  "privacyLinkLabel": "privacy policy",
+  "privacyHref": "/privacy-policy/",
+  "heading": "Sign up for your first session",
+  "intro": "Leave a few details and we will call back to arrange a time.",
+  "rodoConsent": "By sending this form, you confirm that you have read the",
+  "endpoint": "",
+  "serviceField": {
+    "name": "service",
+    "label": "What are you looking for?",
+    "placeholder": "Choose the type of support",
+    "otherOption": "Not sure yet"
+  },
+  "defaultFields": [
+    {
+      "name": "name",
+      "label": "Name",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Kasia",
+      "autoComplete": "given-name"
+    },
+    {
+      "name": "phone",
+      "label": "Phone (optional)",
+      "type": "tel",
+      "required": false,
+      "placeholder": "e.g. 500 000 000",
+      "autoComplete": "tel"
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "placeholder": "e.g. kasia@mail.com",
+      "autoComplete": "email"
+    },
+    {
+      "name": "message",
+      "label": "Where would you like to start?",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "For example: I am coming back to exercise and would like two sessions a week after work. Please do not share health details.",
+      "rows": 5
+    }
+  ]
+}

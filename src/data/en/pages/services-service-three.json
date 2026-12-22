@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Nutrition consultations and plans | Pulse Training Studio",
+    "description": "Nutrition consultation and a seven-day meal plan at Pulse. See what each session covers, what the shopping list includes and the gross prices in PLN."
+  },
+  "label": "Nutrition",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "Food you can fit into everyday life.",
+  "lead": "Michał helps you look at meals, shopping and your daily rhythm. No list of bans to start, with room for your preferences.",
+  "facts": [
+    { "label": "Duration", "value": "60 min" },
+    { "label": "Price", "value": "from PLN 220" },
+    { "label": "Coach", "value": "Michał" }
+  ],
+  "options": {
+    "title": "Consultation or meal plan?",
+    "items": [
+      {
+        "name": "Nutrition consultation",
+        "price": "PLN 220",
+        "period": "per 60 min",
+        "points": [
+          "A talk about meals and preferences",
+          "A summary of the agreed steps",
+          "No medical documentation needed"
+        ]
+      },
+      {
+        "name": "Seven-day meal plan",
+        "price": "PLN 250",
+        "period": "one-time",
+        "points": [
+          "Meals for seven days",
+          "A shopping list and simple swaps",
+          "One adjustment within two weeks"
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "title": "How the consultation goes",
+    "items": [
+      {
+        "time": "0 to 15 min",
+        "title": "Meals on an ordinary day",
+        "text": "Michał asks what you eat and at what times, without judging. The daily rhythm matters more than a perfect menu."
+      },
+      {
+        "time": "15 to 30 min",
+        "title": "Shopping and budget",
+        "text": "You talk about where you shop, what you can spend and which products you already like."
+      },
+      {
+        "time": "30 to 45 min",
+        "title": "Preferences and cooking",
+        "text": "You agree how much time you have to cook and which dishes fit your week."
+      },
+      {
+        "time": "45 to 60 min",
+        "title": "First steps",
+        "text": "You get a summary of a few steps you can start right away."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Swaps and shopping list",
+      "body": "Each meal comes with a simple swap of similar composition, so you can change a product when it runs out. The shopping list fits on one page and follows the order of the shop.",
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Hands prepare buckwheat and vegetables in a bowl in a home kitchen"
+      }
+    },
+    {
+      "heading": "Meal plan adjustments",
+      "body": "One preference adjustment is included in the meal plan price. You send it within two weeks of receiving the plan. Consultation and meal plan together cost PLN 450 gross as a package."
+    },
+    {
+      "heading": "What we do not do",
+      "body": "We do not treat conditions or interpret test results. If you need diagnostics, we refer you to a doctor or specialist. We do not promise a change in body weight within a set time."
+    }
+  ],
+  "next": {
+    "title": "Start with one consultation.",
+    "text": "Pick a time, and during the meeting we decide whether you also need a meal plan.",
+    "primary": {
+      "label": "Pick a time from the schedule",
+      "href": "/#schedule"
+    },
+    "secondary": {
+      "label": "Compare all formats",
+      "href": "/services/"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/nutrition-consultation.webp",
+    "alt": "Dietitian Michał talks about meals at a table"
+  },
+  "cta": {
+    "label": "Book your first session",
+    "href": "/#first-session"
+  }
+}

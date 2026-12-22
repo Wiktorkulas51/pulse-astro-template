@@ -1,0 +1,108 @@
+{
+  "seo": {
+    "title": "Trening personalny | Pulse Studio Treningu",
+    "description": "Trening personalny 1:1, trening w parze i miesięczny pakiet Pulse w Warszawie. Poznaj zakres spotkań i ceny brutto."
+  },
+  "label": "Trening personalny",
+  "tagline": "Pulse Studio Treningu w Warszawie.",
+  "title": "Pierwszy trening nie wymaga formy. Tylko punktu startu.",
+  "lead": "Anna prowadzi Cię przez ćwiczenia i pomaga znaleźć tempo, do którego da się wracać. Trenuj sam z trenerką albo przyjdź z bliską osobą.",
+  "facts": [
+    { "label": "Czas", "value": "60 min" },
+    { "label": "Cena", "value": "od 200 zł" },
+    { "label": "Prowadzi", "value": "Anna" }
+  ],
+  "options": {
+    "title": "1:1 czy w parze?",
+    "items": [
+      {
+        "name": "Trening 1:1",
+        "price": "200 zł",
+        "period": "za 60 min",
+        "points": [
+          "Pełna uwaga trenerki przez całe spotkanie",
+          "Plan dobrany do Twojego tempa",
+          "Termin ustalany indywidualnie"
+        ]
+      },
+      {
+        "name": "Trening w parze",
+        "price": "280 zł",
+        "period": "za dwie osoby, 60 min",
+        "points": [
+          "Wychodzi 140 zł na osobę",
+          "Wspólny termin i osobny dobór ćwiczeń",
+          "Dobry wybór dla dwóch osób, które chcą trenować razem"
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "title": "Pierwszy trening minuta po minucie",
+    "items": [
+      {
+        "time": "0 do 10 min",
+        "title": "Rozmowa na start",
+        "text": "Anna pyta, jak się czujesz, jak wygląda Twój tydzień i czego oczekujesz od treningu."
+      },
+      {
+        "time": "10 do 25 min",
+        "title": "Rozgrzewka",
+        "text": "Krótka rozgrzewka i pierwsze ruchy bez dodatkowego obciążenia."
+      },
+      {
+        "time": "25 do 45 min",
+        "title": "Nauka ćwiczeń",
+        "text": "Anna pokazuje technikę trzech lub czterech ćwiczeń i dobiera do nich obciążenie."
+      },
+      {
+        "time": "45 do 55 min",
+        "title": "Część główna",
+        "text": "Pierwszy zestaw w Twoim tempie, z przerwami na odpoczynek i pytania."
+      },
+      {
+        "time": "55 do 60 min",
+        "title": "Podsumowanie",
+        "text": "Ustalacie, co robić do kolejnego spotkania i kiedy się zobaczycie."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Zmiana terminu",
+      "body": "Termin możesz zmienić bez kosztu do 24 godzin przed sesją. Późniejsza zmiana oznacza rozliczenie tego spotkania, więc zgłaszaj ją z wyprzedzeniem."
+    },
+    {
+      "heading": "Co zabrać",
+      "body": "Wygodny strój, buty z płaską podeszwą, butelkę wody i ręcznik. Sprzęt do pierwszych spotkań jest w studiu, więc nie musisz nic kupować przed startem."
+    },
+    {
+      "heading": "Trening w parze w praktyce",
+      "body": "Dwie osoby ćwiczą w tym samym czasie, ale każda ma swój dobór ćwiczeń i obciążenia. Anna przechodzi między stanowiskami i poprawia technikę, zanim ktokolwiek zwiększy ciężar.",
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Dwie osoby wykonują ćwiczenia w parze w studiu Pulse"
+      }
+    }
+  ],
+  "next": {
+    "title": "Zacznij od jednego terminu.",
+    "text": "Wybierz wolną godzinę w grafiku, a resztę ustalimy na miejscu.",
+    "primary": {
+      "label": "Wybierz termin z grafiku",
+      "href": "/#schedule"
+    },
+    "secondary": {
+      "label": "Porównaj wszystkie formy",
+      "href": "/services/"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/personal-training.webp",
+    "alt": "Trenerka Anna obserwuje kobietę wykonującą przysiad z lekkim odważnikiem"
+  },
+  "cta": {
+    "label": "Umów pierwszy trening",
+    "href": "/#first-session"
+  }
+}

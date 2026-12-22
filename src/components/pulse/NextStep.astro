@@ -1,0 +1,26 @@
+---
+// Zamknięcie podstrony: jedno zdanie i przejście do grafiku. Bez osobnego panelu CTA Pulsea.
+import PulseIcon from './PulseIcon.astro';
+
+interface Props {
+  title: string;
+  text: string;
+  primary: { label: string; href: string };
+  secondary?: { label: string; href: string };
+}
+
+const { title, text, primary, secondary } = Astro.props;
+---
+
+<section class="p-next">
+  <div class="p-wrap p-next__inner">
+    <h2 class="p-h2">{title}</h2>
+    <div class="p-next__side">
+      <p class="p-lead">{text}</p>
+      <div class="p-next__actions">
+        <a class="p-btn" href={primary.href}>{primary.label}<PulseIcon name="arrow" /></a>
+        {secondary && <a class="p-btn p-btn--ghost" href={secondary.href}>{secondary.label}</a>}
+      </div>
+    </div>
+  </div>
+</section>

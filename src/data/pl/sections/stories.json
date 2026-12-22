@@ -1,0 +1,62 @@
+{
+  "title": "Historie zmian.",
+  "description": "Pięć osób, które zaczynały z bardzo różnych miejsc. Każda karta pokazuje punkt wyjścia, to, na co się umówiliśmy, i co zmieniło się w pierwszym tygodniu.",
+  "prevLabel": "Poprzednia historia",
+  "nextLabel": "Następna historia",
+  "startLabel": "Punkt wyjścia",
+  "agreedLabel": "Co ustaliliśmy",
+  "weekLabel": "Co zmieniło się w tygodniu",
+  "link": {
+    "label": "Wszystkie historie",
+    "href": "/transformations/"
+  },
+  "items": [
+    {
+      "title": "Powrót po przerwie",
+      "start": "Po kilku latach przerwy wraca do ćwiczeń i nie wie, od czego zacząć.",
+      "agreed": "Dwa krótkie treningi w tygodniu i nauka podstawowych ruchów. Bez mierzenia postępów w pierwszym miesiącu.",
+      "week": "Ustaliliśmy stałą porę treningu w pierwszej połowie tygodnia, a ćwiczenia w domu stały się krótką rutyną.",
+      "person": "Kasia, 34 lata",
+      "image": {
+        "src": "/images/demo/progress-session.webp",
+        "alt": "Trenerka omawia z klientką ćwiczenia podczas sesji w studiu"
+      }
+    },
+    {
+      "title": "Trening w parze",
+      "start": "Ćwiczy z partnerem, ale tempo i obciążenie są u każdego inne.",
+      "agreed": "Wspólny termin raz w tygodniu i osobny dobór ćwiczeń dla każdej osoby.",
+      "week": "Para wybrała godzinę, która pasuje obojgu, i zaplanowała wspólne posiłki na dni treningowe.",
+      "person": "Marek, 39 lat",
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Dwie osoby ćwiczą w studiu pod opieką trenerki"
+      }
+    },
+    {
+      "title": "Plan jedzenia przy pracy zmianowej",
+      "start": "Pracuje na zmiany i je w przypadkowych porach.",
+      "agreed": "Trzy stałe posiłki w tygodniu i lista zakupów, która nie wymaga planowania każdego wieczoru.",
+      "week": "Ustaliliśmy, co kupować na dwa tygodnie, i jak przygotować posiłek do pracy w dziesięć minut.",
+      "person": "Paweł, 41 lat",
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Dłonie układają kaszę i warzywa w misce w domowej kuchni"
+      }
+    },
+    {
+      "title": "Ruch przy pracy siedzącej",
+      "start": "Ma siedzącą pracę i mało czasu w ciągu dnia.",
+      "agreed": "Krótkie przerwy na ruch co kilka godzin i jeden trening tygodniowo w studiu.",
+      "week": "Przerwy na ruch weszły w rytm dnia, a trening ma stały termin w kalendarzu.",
+      "person": "Ewa, 38 lat"
+    },
+    {
+      "title": "Regularność po urodzeniu dziecka",
+      "start": "Wraca do ćwiczeń po urodzeniu dziecka i ma niewiele wolnego czasu.",
+      "agreed": "Trening w krótkich blokach, z planem na dni, w których zajęcia są trudniejsze.",
+      "week": "Ćwiczenia przesunęliśmy na poranki, a plan ma wersję na 20 minut, gdy czasu jest najmniej.",
+      "person": "Monika, 33 lata"
+    }
+  ]
+}

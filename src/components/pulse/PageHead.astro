@@ -1,0 +1,58 @@
+---
+// Nagłówek podstron: H1 w Archivo Black na grafitowym tle i zdjęcie w prostokątnym kadrze obok.
+// Bez słowa w obrysie (zostaje tylko w hero strony głównej). Fakty pod tekstem, gdy strona je ma.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import PulseIcon from './PulseIcon.astro';
+
+interface Crumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  title: string;
+  lead: string;
+  crumbs: Crumb[];
+  image?: { src?: string; alt: string };
+  facts?: { label: string; value: string }[];
+  cta?: { label: string; href: string };
+  /** Strony prawne: bez zdjęcia, węższa kolumna. */
+  compact?: boolean;
+}
+
+const { title, lead, crumbs, image, facts = [], cta, compact = false } = Astro.props;
+const locale = getLocale(Astro);
+const { breadcrumbs } = getContent(locale);
+const trail: Crumb[] = [{ label: breadcrumbs.homeLabel, href: routePath('home', locale) }, ...crumbs];
+---
+
+<section class:list={['p-head', compact && 'is-compact', !image?.src && 'no-media']}>
+  <div class="p-wrap p-head__grid">
+    <div class="p-head__text">
+      <nav class="p-crumbs" aria-label={breadcrumbs.ariaLabel}>
+        <ol>
+          {trail.map((crumb, index) => (
+            <li>
+              {crumb.href && index < trail.length - 1
+                ? <a href={crumb.href}>{crumb.label}</a>
+                : <span aria-current="page">{crumb.label}</span>}
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <h1 class="p-head__title">{title}</h1>
+      <p class="p-head__lead">{lead}</p>
+      {cta && <div><a class="p-btn" href={cta.href}>{cta.label}<PulseIcon name="arrow" /></a></div>}
+      {facts.length > 0 && (
+        <dl class="p-head__facts">
+          {facts.map((fact) => <div><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
+        </dl>
+      )}
+    </div>
+    {image?.src && (
+      <figure class="p-head__media"><img src={image.src} alt={image.alt} loading="eager" decoding="async" /></figure>
+    )}
+  </div>
+</section>

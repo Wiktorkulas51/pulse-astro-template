@@ -1,0 +1,20 @@
+{
+  "title": "Ruch, który pasuje do Ciebie.",
+  "titleOutline": "Ruch,",
+  "titleRest": "który pasuje do Ciebie.",
+  "description": "Trening personalny, plan online i dietetyka w Warszawie. Zaczynamy od Twojego punktu wyjścia.",
+  "slotsTitle": "Najbliższy wolny termin",
+  "primaryCta": {
+    "label": "Wybierz termin z grafiku",
+    "href": "/#schedule"
+  },
+  "secondaryCta": {
+    "label": "Pakiety",
+    "href": "/#packages"
+  },
+  "image": {
+    "src": "/images/demo/hero-session.webp",
+    "alt": "Trenerka Anna prowadzi klientkę w przysiadzie z kettlebell w studiu",
+    "placeholder": "Kadr 4:3: trenerka i klientka w studiu"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Move in a way that fits you.",
+  "titleOutline": "Move",
+  "titleRest": "in a way that fits you.",
+  "description": "Personal training, online plans and nutrition in Warsaw. We start from where you are now.",
+  "slotsTitle": "Next free slot",
+  "primaryCta": {
+    "label": "Pick a time from the schedule",
+    "href": "/#schedule"
+  },
+  "secondaryCta": {
+    "label": "Packages",
+    "href": "/#packages"
+  },
+  "image": {
+    "src": "/images/demo/hero-session.webp",
+    "alt": "Trainer Anna guides a client through a kettlebell squat in the studio",
+    "placeholder": "Frame 4:3: trainer and client in the studio"
+  }
+}

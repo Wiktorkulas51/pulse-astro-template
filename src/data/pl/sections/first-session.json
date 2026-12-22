@@ -1,0 +1,52 @@
+{
+  "title": "Pierwszy trening.",
+  "description": "Wybierz termin, podaj cel i kontakt, a oddzwonimy, żeby potwierdzić szczegóły.",
+  "selectedLabel": "Wybrany termin",
+  "emptySelection": "Nie wybrano terminu. Wybierz godzinę z grafiku albo napisz, kiedy możesz.",
+  "changeLabel": "Zmień",
+  "changeHref": "/#schedule",
+  "goalLegend": "Twój cel",
+  "goals": [
+    { "value": "lose", "label": "Schudnąć" },
+    { "value": "strength", "label": "Siła i forma" },
+    { "value": "return", "label": "Powrót do ruchu" },
+    { "value": "food", "label": "Jedzenie" }
+  ],
+  "fields": {
+    "name": { "label": "Imię", "placeholder": "np. Kasia" },
+    "contact": { "label": "Telefon lub e-mail", "placeholder": "np. 500 000 000" },
+    "experience": {
+      "label": "Doświadczenie",
+      "options": ["Zaczynam od zera", "Ćwiczę czasem", "Ćwiczę regularnie"]
+    },
+    "message": {
+      "label": "Wiadomość",
+      "placeholder": "Napisz, co Cię martwi albo czego oczekujesz. Nie podawaj danych o zdrowiu."
+    }
+  },
+  "requiredError": "To pole jest wymagane.",
+  "consentNote": "Wysyłając zgłoszenie, zgadzasz się na kontakt w sprawie pierwszego treningu i potwierdzasz zapoznanie się z polityką prywatności.",
+  "privacyLabel": "polityką prywatności",
+  "privacyHref": "/privacy-policy/",
+  "submitLabel": "Wyślij zgłoszenie",
+  "successTitle": "Dziękujemy, zgłoszenie jest gotowe.",
+  "successText": "Formularz nie ma jeszcze podłączonego odbiorcy, więc nic nie zostało wysłane. Aby umówić pierwszy trening, zadzwoń: +48 22 418 27 60.",
+  "questions": [
+    {
+      "q": "Czy dam radę bez formy?",
+      "a": "Tak. Pierwsze zajęcia służą poznaniu ćwiczeń i tempa, a nie sprawdzeniu kondycji. Trener dobiera obciążenie do tego, co czujesz."
+    },
+    {
+      "q": "Co zabrać na pierwszy trening?",
+      "a": "Wygodny strój, buty na płaskiej podeszwie, butelkę wody i ręcznik. Resztę omówimy podczas rozmowy."
+    },
+    {
+      "q": "Jak zmienić termin?",
+      "a": "Napisz lub zadzwoń najpóźniej 24 godziny przed sesją. Zmiana w tym czasie jest bezpłatna."
+    }
+  ],
+  "image": {
+    "src": "/images/demo/studio.webp",
+    "alt": "Wnętrze studia Pulse z matami i sprzętem do ćwiczeń"
+  }
+}

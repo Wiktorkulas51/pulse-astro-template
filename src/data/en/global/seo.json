@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "Pulse Training Studio | Training and nutrition, Warsaw",
+  "defaultDescription": "One-to-one training, partner sessions, online plans and nutrition support in Warsaw. Start from where you are and pick a free time from the schedule.",
+  "defaultOgImage": "/images/og/pulse-en.jpg",
+  "index": false,
+  "follow": false,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "clarityId": ""
+  }
+}

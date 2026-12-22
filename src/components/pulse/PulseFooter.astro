@@ -1,0 +1,42 @@
+---
+// Stopka bez dużego wordmarku i newslettera: dane studia, grafik, usługi, dokumenty, języki.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import PulseLang from './PulseLang.astro';
+
+const locale = getLocale(Astro);
+const { footer, company } = getContent(locale);
+const phoneHref = `tel:${company.phone.replace(/\s+/g, '')}`;
+const year = new Date().getFullYear();
+---
+
+<footer class="p-footer">
+  <div class="p-wrap">
+    <div class="p-footer__grid">
+      <div class="p-footer__brand">
+        <a class="p-logo" href={routePath('home', locale)}><span class="p-logo__word">PULSE</span></a>
+        <p class="p-footer__about">{footer.about}</p>
+        <address class="p-footer__contact">
+          <span>{company.address}, {company.zipCode} {company.city}</span>
+          <a href={phoneHref}>{company.phone}</a>
+          <a href={`mailto:${company.email}`}>{company.email}</a>
+        </address>
+        <p class="p-footer__hours">{company.hours}</p>
+      </div>
+      {footer.columns.map((column) => (
+        <nav class="p-footer__col" aria-label={column.title}>
+          <h2>{column.title}</h2>
+          <ul>
+            {column.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}
+          </ul>
+        </nav>
+      ))}
+    </div>
+    <div class="p-footer__bottom">
+      <p>© {year} {company.fullName}. {footer.copyrightText}</p>
+      <PulseLang />
+      <p>{footer.attribution.prefix} <a href={footer.attribution.href}>{footer.attribution.linkLabel}</a></p>
+    </div>
+  </div>
+</footer>

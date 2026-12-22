@@ -1,0 +1,77 @@
+{
+  "title": "Choose how you want to begin.",
+  "description": "In the studio, with a partner or online. Gross prices in PLN, with no bookings or payments on the site.",
+  "link": {
+    "label": "All services and prices",
+    "href": "/services/"
+  },
+  "ticker": [
+    { "label": "1:1 training", "href": "/services/personal-training/", "price": "PLN 200" },
+    { "label": "In pairs", "href": "/services/personal-training/", "price": "PLN 280" },
+    { "label": "Online plan", "href": "/services/online-training/", "price": "from PLN 249" },
+    { "label": "Nutrition", "href": "/services/nutrition/", "price": "from PLN 220" },
+    { "label": "A month with Pulse", "href": "/#packages", "price": "PLN 760" }
+  ],
+  "items": [
+    {
+      "title": "Personal training 1:1",
+      "description": "60 minutes with Anna: technique, exercises and intensity matched to your starting point. Price: PLN 200 gross per session.",
+      "href": "/services/personal-training/",
+      "image": {
+        "src": "/images/demo/personal-training.webp",
+        "alt": "Trainer Anna watches a woman do a squat with a light kettlebell",
+        "placeholder": "Frame: one-to-one training in the studio"
+      }
+    },
+    {
+      "title": "Partner training",
+      "description": "One shared time slot, exercises adjusted for each person. 60 minutes for two. Price: PLN 280 gross per pair, or PLN 140 per person.",
+      "href": "/services/personal-training/",
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Two people exercise in the studio under a trainer's supervision",
+        "placeholder": "Frame: partner training"
+      }
+    },
+    {
+      "title": "Online training plan",
+      "description": "A four-week plan for home or the gym, exercise instructions and one update after a review. Price: PLN 249 gross.",
+      "href": "/services/online-training/",
+      "image": {
+        "src": "/images/demo/online-training.webp",
+        "alt": "A woman unrolls an exercise mat at home with a laptop nearby",
+        "placeholder": "Frame: training plan at home"
+      }
+    },
+    {
+      "title": "Nutrition consultation",
+      "description": "60 minutes with Michał about meals, daily routines and the changes you would like to make. Price: PLN 220 gross.",
+      "href": "/services/nutrition/",
+      "image": {
+        "src": "/images/demo/nutrition-consultation.webp",
+        "alt": "Dietitian Michał talks about everyday meals at a table",
+        "placeholder": "Frame: consultation at a table"
+      }
+    },
+    {
+      "title": "A meal plan for your week",
+      "description": "A seven-day meal plan, a shopping list and one preference adjustment. Price: PLN 250 gross; the consultation is separate.",
+      "href": "/services/nutrition/",
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Hands arrange buckwheat and vegetables in a bowl in a home kitchen",
+        "placeholder": "Frame: meals in a home kitchen"
+      }
+    },
+    {
+      "title": "A month with Pulse",
+      "description": "Four 60-minute one-to-one sessions, a plan between sessions and a weekly review. Price: PLN 760 gross for four weeks, without nutrition.",
+      "href": "/services/personal-training/",
+      "image": {
+        "src": "/images/demo/monthly-coaching.webp",
+        "alt": "Anna reviews upcoming sessions with a trainee",
+        "placeholder": "Frame: reviewing the monthly plan"
+      }
+    }
+  ]
+}

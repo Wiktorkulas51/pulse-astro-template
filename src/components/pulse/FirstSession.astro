@@ -1,0 +1,32 @@
+---
+// Zgłoszenie na pierwszy trening. Termin przychodzi z grafiku (scripts/pulse.ts), cel to 4 duże przyciski.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import FirstSessionForm from './FirstSessionForm.astro';
+
+const { firstSession: form } = getContent(getLocale(Astro));
+
+// FAQPage structured data from the visible questions, so search results can show the answers.
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: form.questions.map((item) => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
+};
+---
+
+<script type="application/ld+json" is:inline set:html={JSON.stringify(faqSchema)} />
+
+<section class="p-first p-light-scope" id="first-session" aria-labelledby="first-title">
+  <div class="p-wrap p-first__grid">
+    <div class="p-first__info">
+      <h2 class="p-h2" id="first-title">{form.title}</h2>
+      <p class="p-lead">{form.description}</p>
+      <figure class="p-first__photo"><img src={form.image.src} alt={form.image.alt} loading="lazy" decoding="async" /></figure>
+      <dl class="p-qa">
+        {form.questions.map((item) => <div><dt>{item.q}</dt><dd>{item.a}</dd></div>)}
+      </dl>
+    </div>
+
+    <FirstSessionForm />
+  </div>
+</section>

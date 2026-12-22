@@ -1,0 +1,46 @@
+---
+// Menu mobilne jako pełny ekran: duże linki, usługi, godziny studia, telefon i CTA.
+// Id i atrybuty zgodne z scripts/drawer.ts (fokus, Escape, blokada przewijania).
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import PulseLang from './PulseLang.astro';
+import PulseIcon from './PulseIcon.astro';
+
+const locale = getLocale(Astro);
+const { header, footer, company } = getContent(locale);
+const menu = (header as { menu?: Record<string, string> }).menu ?? {};
+const services = footer.columns[0]?.links ?? [];
+const phoneHref = `tel:${company.phone.replace(/\s+/g, '')}`;
+---
+
+<div class="p-menu" id="site-nav-drawer" role="dialog" aria-modal="true" aria-label={header.aria.drawer}>
+  <div class="p-wrap p-menu__top">
+    <a class="p-logo" href={routePath('home', locale)} data-navbar-close><span class="p-logo__word">PULSE</span></a>
+    <button class="p-menu-btn" type="button" data-navbar-close aria-label={header.aria.menuClose}>{menu.closeLabel ?? 'Close'}</button>
+  </div>
+  <div class="p-wrap">
+    <ul class="p-menu__links">
+      {header.items.map((item) => (
+        <li><a href={item.href} data-navbar-close>{item.label}</a></li>
+      ))}
+    </ul>
+    <div class="p-menu__grid">
+      <div>
+        <p class="p-menu__title">{menu.servicesTitle ?? footer.columns[0]?.title}</p>
+        <ul class="p-menu__services">
+          {services.map((link) => <li><a href={link.href} data-navbar-close>{link.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <p class="p-menu__title">{menu.hoursTitle ?? ''}</p>
+        <p class="p-menu__hours">{company.hours}</p>
+      </div>
+    </div>
+  </div>
+  <div class="p-wrap p-menu__bottom">
+    <a class="p-btn" href={header.cta.href} data-navbar-close>{header.cta.label}<PulseIcon name="arrow" /></a>
+    <a class="p-btn p-btn--ghost" href={phoneHref}><PulseIcon name="phone" />{company.phone}</a>
+    <PulseLang />
+  </div>
+</div>

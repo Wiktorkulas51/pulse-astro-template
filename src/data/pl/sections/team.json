@@ -1,0 +1,31 @@
+{
+  "title": "Kto Cię poprowadzi.",
+  "members": [
+    {
+      "name": "Anna",
+      "role": "Trenerka personalna",
+      "bio": "Prowadzi treningi 1:1 i w parach oraz przygotowuje plany online. Pracuje z osobami, które zaczynają albo wracają do ruchu.",
+      "principle": "Pierwszy trening to nauka ruchu, nie test formy.",
+      "topics": ["Trening 1:1", "W parach", "Plan online"],
+      "image": {
+        "src": "/images/demo/trainer-portrait.webp",
+        "alt": "Portret trenerki Anny w jasnym tle studia"
+      }
+    },
+    {
+      "name": "Michał",
+      "role": "Dietetyk",
+      "bio": "Konsultacje i jadłospisy dopasowane do pracy, czasu i budżetu. Pomaga zamienić zasady w posiłki, które da się zjeść w zwykłym tygodniu.",
+      "principle": "Zmiany w jedzeniu zaczynamy od jednej rzeczy, którą da się utrzymać.",
+      "topics": ["Konsultacja", "Jadłospis", "Zakupy i zamienniki"],
+      "image": {
+        "src": "/images/demo/dietitian-portrait.webp",
+        "alt": "Portret dietetyka Michała w jasnym tle studia"
+      }
+    }
+  ],
+  "link": {
+    "label": "Poznaj studio",
+    "href": "/about/"
+  }
+}

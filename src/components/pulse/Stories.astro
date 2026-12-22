@@ -1,0 +1,52 @@
+---
+// Historie zmian jako stos kart: widać jedną kartę i krawędzie dwóch kolejnych.
+// Strzałki, klawiatura i przeciągnięcie obsługuje scripts/pulse.ts.
+// Jedyna ciemna sekcja między jasnymi: panel odsunięty od krawędzi, żeby czytał się jako karta na jasnym tle.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import PulseIcon from './PulseIcon.astro';
+
+const { stories } = getContent(getLocale(Astro));
+const total = stories.items.length;
+const pos = (index: number) => (index < 3 ? String(index) : 'hidden');
+---
+
+<section class="p-stories" id="stories" aria-labelledby="stories-title" data-stories>
+  <div class="p-wrap">
+  <div class="p-stories__panel p-stories__grid">
+    <div class="p-stories__intro">
+      <div class="p-stories__head">
+        <h2 class="p-h2" id="stories-title">{stories.title}</h2>
+        {/* Why: on desktop the column under the heading stood empty next to the card stack; a short lead says what each card contains. */}
+        {stories.description && <p class="p-stories__lead">{stories.description}</p>}
+      </div>
+      <div class="p-stories__nav">
+        <div class="p-stories__controls">
+          <button class="p-round" type="button" data-stories-prev aria-label={stories.prevLabel}><PulseIcon name="arrow-left" /></button>
+          <button class="p-round" type="button" data-stories-next aria-label={stories.nextLabel}><PulseIcon name="arrow" /></button>
+          <span class="p-stories__count" aria-live="polite" data-stories-count>1 / {total}</span>
+        </div>
+        <p><a class="p-link" href={stories.link.href}>{stories.link.label}</a></p>
+      </div>
+    </div>
+    <div class="p-stack" data-stories-stack>
+      {stories.items.map((story, index) => (
+        <article class:list={['p-story', story.image && 'has-media']} data-pos={pos(index)} aria-hidden={index === 0 ? undefined : 'true'} aria-roledescription="slide" aria-label={`${index + 1} / ${total}`}>
+          {story.image && (
+            <figure class="p-story__media"><img src={story.image.src} alt={story.image.alt} loading="lazy" decoding="async" draggable="false" /></figure>
+          )}
+          <div class="p-story__body">
+            <h3 class="p-story__title">{story.title}</h3>
+            <dl class="p-story__parts">
+              <div><dt>{stories.startLabel}</dt><dd>{story.start}</dd></div>
+              <div><dt>{stories.agreedLabel}</dt><dd>{story.agreed}</dd></div>
+              <div><dt>{stories.weekLabel}</dt><dd>{story.week}</dd></div>
+            </dl>
+            <p class="p-story__person">{story.person}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+  </div>
+</section>

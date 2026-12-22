@@ -1,0 +1,23 @@
+{
+  "title": "Two people. One plan built around you.",
+  "description": "Anna leads the training and Michał helps make everyday meals easier to manage. We start with the time you have and what you would like to change.",
+  "image": {
+    "src": "/images/demo/team.webp",
+    "alt": "Trainer Anna and dietitian Michał in the Pulse studio",
+    "placeholder": "Frame: the team at the studio entrance"
+  },
+  "stats": [
+    {
+      "value": "1:1",
+      "label": "individual attention during training"
+    },
+    {
+      "value": "60 min",
+      "label": "length of one personal session"
+    },
+    {
+      "value": "PLN",
+      "label": "gross prices, clear before you start"
+    }
+  ]
+}

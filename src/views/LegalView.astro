@@ -1,0 +1,228 @@
+---
+// Why: dokument prawny czyta się jak artykuł, a nie jak sekcje marketingowe. Boczne menu pozwala przejść
+// między dokumentami bez powrotu do stopki, a dane firmy trafiają do treści z company.json.
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import PageHead from '@components/pulse/PageHead.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath, type RouteId } from '@/i18n/routes';
+import { fillCompanyPlaceholders, legalBodyToHtml } from '@utils/legal-body-to-html';
+
+interface Props {
+  page: 'privacyPage' | 'termsPage' | 'cookiesPage';
+}
+
+const routeByPage: Record<Props['page'], RouteId> = {
+  privacyPage: 'privacy-policy',
+  termsPage: 'terms',
+  cookiesPage: 'cookies',
+};
+
+const locale = getLocale(Astro);
+const content = getContent(locale);
+const page = content[Astro.props.page];
+const { company, legal, footer } = content;
+const currentHref = routePath(routeByPage[Astro.props.page], locale);
+// The documents name the company's own site, not the address the build happens to run on.
+const siteHost = company.email.split('@')[1];
+const fill = (text: string) => fillCompanyPlaceholders(text, company, siteHost);
+const html = legalBodyToHtml(fill(page.body));
+---
+
+<Layout title={fill(page.seo.title)} description={fill(page.seo.description)}>
+  <PageHead compact title={page.title} lead={fill(page.lead)} crumbs={[{ label: page.label }]} />
+  <section class="legal-section">
+    <div class="p-wrap">
+      <div class="legal-doc">
+        <nav class="legal-doc__nav" aria-label={footer.aria.legalDocs}>
+          <ul>
+            {footer.legal.map((link) => (
+              <li>
+                <a href={link.href} aria-current={link.href === currentHref ? 'page' : undefined}>{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <article class="legal-doc__article">
+          <p class="legal-doc__updated">{legal.updatedLabel} {page.lastUpdated}</p>
+          <div class="legal-doc__body" set:html={html} />
+          <footer class="legal-doc__footer">
+            <div>
+              <p class="legal-doc__footer-title">{legal.legalFaqTitle}</p>
+              <p>{legal.legalFaqText}</p>
+            </div>
+            <a href={legal.legalContactHref} class="legal-doc__contact">
+              {legal.legalContactCta}
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4-4 4" /></svg>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  /* Dokument czyta się jak artykuł: wąska kolumna, nagłówki Archivo Black, bez obrazów i dekoracji. */
+  .legal-section {
+    padding-bottom: var(--p-section);
+  }
+
+  .legal-doc {
+    display: grid;
+    gap: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--p-line);
+  }
+
+  .legal-doc__nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .legal-doc__nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--p-muted);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s var(--p-ease);
+  }
+
+  .legal-doc__nav a:hover {
+    color: var(--p-text);
+  }
+
+  .legal-doc__nav a[aria-current='page'] {
+    color: var(--p-text);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--p-orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.4em;
+  }
+
+  .legal-doc__article {
+    max-width: 46rem;
+  }
+
+  .legal-doc__updated {
+    margin: 0;
+    color: var(--p-muted);
+    font-size: 0.9rem;
+  }
+
+  .legal-doc__body :global(section) {
+    padding-top: 2.5rem;
+    scroll-margin-top: 2rem;
+  }
+
+  .legal-doc__body :global(h2) {
+    margin: 0 0 0.9rem;
+    color: var(--p-text);
+    font-family: var(--p-font-display);
+    font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem);
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .legal-doc__body :global(:is(p, li)) {
+    color: var(--p-muted);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+  }
+
+  .legal-doc__body :global(p) {
+    margin: 0 0 1rem;
+  }
+
+  .legal-doc__body > :global(p:first-child) {
+    margin-top: 2rem;
+  }
+
+  .legal-doc__body :global(ul) {
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+
+  .legal-doc__body :global(li::marker) {
+    color: var(--p-orange);
+  }
+
+  .legal-doc__body :global(a) {
+    color: var(--p-text);
+    text-decoration: underline;
+    text-decoration-color: var(--p-orange);
+    text-underline-offset: 4px;
+  }
+
+  .legal-doc__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin-top: 3rem;
+    padding: 1.5rem;
+    border-radius: var(--p-radius-media);
+    background: var(--p-surface);
+  }
+
+  .legal-doc__footer p {
+    margin: 0;
+    color: var(--p-muted);
+  }
+
+  .legal-doc__footer .legal-doc__footer-title {
+    margin-bottom: 0.25rem;
+    color: var(--p-text);
+    font-weight: 600;
+  }
+
+  .legal-doc__contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    color: var(--p-text);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--p-orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.35em;
+  }
+
+  .legal-doc__contact svg {
+    width: 1rem;
+    height: 1rem;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  @media (min-width: 64rem) {
+    .legal-doc {
+      grid-template-columns: 14rem minmax(0, 1fr);
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: start;
+    }
+
+    .legal-doc__nav {
+      position: sticky;
+      top: 2rem;
+    }
+
+    .legal-doc__nav ul {
+      display: grid;
+    }
+  }
+</style>

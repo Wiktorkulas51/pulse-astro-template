@@ -1,0 +1,90 @@
+{
+  "about": "Trening, który mieści się w Twoim tygodniu. Pulse Studio Treningu w Warszawie to kameralne studio: trening 1:1, w parach, plany online i dietetyka.",
+  "contactTitle": "Studio",
+  "copyrightText": "Wszelkie prawa zastrzeżone.",
+  "attribution": {
+    "label": "Stworzone przez WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Stworzone przez",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Szybkie linki i dokumenty",
+    "legalDocs": "Dokumenty prawne"
+  },
+  "columns": [
+    {
+      "title": "Usługi",
+      "links": [
+        {
+          "label": "Wszystkie usługi",
+          "href": "/services/"
+        },
+        {
+          "label": "Trening personalny",
+          "href": "/services/personal-training/"
+        },
+        {
+          "label": "Trening online",
+          "href": "/services/online-training/"
+        },
+        {
+          "label": "Dietetyka",
+          "href": "/services/nutrition/"
+        }
+      ]
+    },
+    {
+      "title": "Studio",
+      "links": [
+        {
+          "label": "Grafik",
+          "href": "/#schedule"
+        },
+        {
+          "label": "Historie",
+          "href": "/transformations/"
+        },
+        {
+          "label": "O nas",
+          "href": "/about/"
+        },
+        {
+          "label": "Kontakt",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Dokumenty",
+      "links": [
+        {
+          "label": "Polityka prywatności",
+          "href": "/privacy-policy/"
+        },
+        {
+          "label": "Regulamin",
+          "href": "/terms/"
+        },
+        {
+          "label": "Polityka cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Polityka prywatności",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Regulamin",
+      "href": "/terms/"
+    },
+    {
+      "label": "Polityka cookies",
+      "href": "/cookies/"
+    }
+  ]
+}

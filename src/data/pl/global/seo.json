@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "Pulse Studio Treningu | Trening personalny i dietetyka w Warszawie",
+  "defaultDescription": "Trening 1:1, trening w parze, plany online i dietetyka w Warszawie. Zacznij od swojego punktu startu i wybierz termin z grafiku.",
+  "defaultOgImage": "/images/og/pulse-pl.jpg",
+  "index": false,
+  "follow": false,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "clarityId": ""
+  }
+}

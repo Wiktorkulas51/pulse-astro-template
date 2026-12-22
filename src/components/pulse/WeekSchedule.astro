@@ -1,0 +1,73 @@
+---
+// Wyróżnik Pulse: grafik tygodnia jako narzędzie wyboru terminu. Klik w wolne zajęcia zaznacza je
+// i przenosi do formularza z wpisanym dniem, godziną i rodzajem (scripts/pulse.ts).
+// Desktop: siatka dni i godzin z H2 w narożniku. Telefon: przełącznik dni (magic line) i lista godzin.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+const { schedule } = getContent(getLocale(Astro));
+const typeById = new Map(schedule.types.map((type) => [type.id, type]));
+const slotAt = (day: string, time: string) => schedule.slots.find((slot) => slot.day === day && slot.time === time);
+const timeLabel = (time: string) => time.replace(/^0/, '');
+const firstDay = schedule.days[0]?.id;
+---
+
+<section class="p-schedule" id="schedule" aria-labelledby="schedule-title" data-schedule>
+  <div class="p-wrap">
+    <div class="p-grid" data-active-day={firstDay}>
+      <div class="p-grid__corner">
+        <h2 class="p-h2" id="schedule-title">{schedule.title}</h2>
+        <p class="p-lead">{schedule.description}</p>
+      </div>
+      <div class="p-days" role="tablist" aria-label={schedule.title} data-days>
+        <span class="p-days__indicator" aria-hidden="true" data-days-indicator></span>
+        {schedule.days.map((day) => (
+          <button type="button" role="tab" aria-selected={day.id === firstDay ? 'true' : 'false'} data-day-tab={day.id} aria-label={day.label}>{day.short}</button>
+        ))}
+      </div>
+      {schedule.days.map((day) => <div class="p-grid__dayhead" aria-hidden="true">{day.label}</div>)}
+
+      {schedule.times.map((time) => (
+        <div class="p-row" data-row>
+          <div class="p-grid__time">{timeLabel(time)}</div>
+          {schedule.days.map((day) => {
+            const slot = slotAt(day.id, time);
+            const type = slot ? typeById.get(slot.type) : undefined;
+            return (
+              <div class:list={['p-cell', day.id !== firstDay && 'is-off']} data-cell-day={day.id} data-filled={slot ? 'true' : undefined}>
+                {slot && type && (
+                  <button
+                    type="button"
+                    class="p-slot"
+                    style={`--len: ${type.duration}`}
+                    aria-pressed="false"
+                    disabled={slot.taken}
+                    data-slot
+                    data-day-label={day.label}
+                    data-time={timeLabel(time)}
+                    data-type-label={type.label}
+                    data-with={type.with}
+                    aria-label={`${day.label}, ${timeLabel(time)}, ${type.label}, ${type.with}, ${type.duration} ${schedule.minutesLabel}${slot.taken ? `, ${schedule.takenLabel}` : ''}`}
+                  >
+                    <span class="p-slot__type">{type.label}</span>
+                    <span class="p-slot__meta">{slot.taken ? schedule.takenLabel : `${type.with}, ${type.duration} ${schedule.minutesLabel}`}</span>
+                    <span class="p-slot__bar" aria-hidden="true"></span>
+                  </button>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+
+    <div class="p-schedule__foot">
+      <ul class="p-legend">
+        {[...new Set(schedule.types.map((type) => type.duration))].sort((a, b) => b - a).map((duration) => (
+          <li><span class="p-legend__bar" style={`--len: ${duration}`} aria-hidden="true"></span>{duration} {schedule.minutesLabel}</li>
+        ))}
+      </ul>
+      <p>{schedule.note}</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,62 @@
+{
+  "title": "Stories of change.",
+  "description": "Five people who started from very different places. Each card shows where they began, what we agreed and what changed in the first week.",
+  "prevLabel": "Previous story",
+  "nextLabel": "Next story",
+  "startLabel": "Starting point",
+  "agreedLabel": "What we agreed",
+  "weekLabel": "What changed in the week",
+  "link": {
+    "label": "All stories",
+    "href": "/transformations/"
+  },
+  "items": [
+    {
+      "title": "Returning after a break",
+      "start": "After several years away from exercise, they came back without knowing where to begin.",
+      "agreed": "Two short sessions a week and learning the basic movements. No measuring progress in the first month.",
+      "week": "We set a regular training time early in the week, and short home exercises became a small routine.",
+      "person": "Kasia, 34",
+      "image": {
+        "src": "/images/demo/progress-session.webp",
+        "alt": "Trainer reviews exercises with a client during a studio session"
+      }
+    },
+    {
+      "title": "Partner training",
+      "start": "They train with a partner, but the pace and load are different for each person.",
+      "agreed": "A shared time slot once a week and a separate choice of exercises for each person.",
+      "week": "The pair picked an hour that suits both of them and planned shared meals on training days.",
+      "person": "Marek, 39",
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Two people exercise in the studio under a trainer's supervision"
+      }
+    },
+    {
+      "title": "Meals on shift work",
+      "start": "They work shifts and eat at irregular times.",
+      "agreed": "Three regular meals a week and a shopping list that does not need planning every evening.",
+      "week": "We agreed what to buy for two weeks and how to prepare a work meal in ten minutes.",
+      "person": "Paweł, 41",
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Hands arrange buckwheat and vegetables in a bowl in a home kitchen"
+      }
+    },
+    {
+      "title": "Movement with a desk job",
+      "start": "They sit at work most of the day and have little time to move.",
+      "agreed": "Short movement breaks every few hours and one studio session a week.",
+      "week": "The movement breaks became part of the day, and training has a fixed slot in the calendar.",
+      "person": "Ewa, 38"
+    },
+    {
+      "title": "Staying regular after a baby",
+      "start": "They are returning to exercise after giving birth and have little free time.",
+      "agreed": "Training in short blocks, with a plan for days when sessions are harder.",
+      "week": "We moved workouts to the mornings and built a 20-minute version for the busiest days.",
+      "person": "Monika, 33"
+    }
+  ]
+}

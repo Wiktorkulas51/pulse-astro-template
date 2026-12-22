@@ -1,0 +1,31 @@
+{
+  "title": "Who helps with what.",
+  "members": [
+    {
+      "name": "Anna",
+      "role": "Personal trainer",
+      "bio": "Leads one-to-one and partner sessions and prepares online plans. She works with people who are starting out or coming back to exercise.",
+      "principle": "The first session is about learning how to move, not testing your fitness.",
+      "topics": ["One-to-one training", "Partner training", "Online plan"],
+      "image": {
+        "src": "/images/demo/trainer-portrait.webp",
+        "alt": "Portrait of trainer Anna in a bright studio"
+      }
+    },
+    {
+      "name": "Michał",
+      "role": "Dietitian",
+      "bio": "Consultations and meal plans that fit your work, time and budget. He helps turn rules into meals you can eat in an ordinary week.",
+      "principle": "We start changing your eating with one thing you can keep up.",
+      "topics": ["Consultation", "Meal plan", "Shopping and swaps"],
+      "image": {
+        "src": "/images/demo/dietitian-portrait.webp",
+        "alt": "Portrait of dietitian Michał in a bright studio"
+      }
+    }
+  ],
+  "link": {
+    "label": "Meet the studio",
+    "href": "/about/"
+  }
+}

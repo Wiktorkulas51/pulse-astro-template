@@ -1,0 +1,20 @@
+{
+  "fullName": "Pulse Studio Treningu",
+  "name": "Pulse",
+  "branding": {
+    "icon": "barbell",
+    "font": "Archivo Black",
+    "tagline": "Ruch, na który masz miejsce.",
+    "logoImage": "/assets/placeholders/logo-placeholder.svg",
+    "favicon": "/favicon.ico",
+    "logoSuffix": "Studio Treningu"
+  },
+  "tagline": "Trening personalny i dietetyka w Warszawie.",
+  "email": "kontakt@pulsestudio-warszawa.pl",
+  "phone": "+48 22 418 27 60",
+  "address": "ul. Puławska 112",
+  "zipCode": "02-620",
+  "city": "Warszawa",
+  "hours": "Pon. do pt. 7:00 do 21:00, sob. 8:00 do 14:00",
+  "socials": {}
+}

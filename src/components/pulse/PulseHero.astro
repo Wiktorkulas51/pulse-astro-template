@@ -1,0 +1,87 @@
+---
+// Hero: pierwsze słowo hasła w obrysie na pełną szerokość, przecina spokojny dół zdjęcia (podłoga, nogi).
+// Kadr zdjęcia jest wygenerowany pod ten slot: twarze w górnej połowie, dolna jedna trzecia spokojna.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import PulseIcon from './PulseIcon.astro';
+
+const { hero, company, schedule } = getContent(getLocale(Astro));
+const data = hero as typeof hero & { titleOutline?: string; titleRest?: string };
+const [firstWord, ...restWords] = hero.title.split(' ');
+const outline = data.titleOutline ?? firstWord;
+const rest = data.titleRest ?? restWords.join(' ');
+// Godziny w osobnych liniach (dni robocze, sobota), żeby „9:00 pm” nie łamało się w środku.
+const hourLines = company.hours.split(/,\s*/);
+// The first free slot from the weekly schedule gives the column next to the photo a concrete next step.
+const freeSlots = hero.slotsTitle
+  ? schedule.slots
+      .filter((slot) => !slot.taken)
+      .slice(0, 1)
+      .map((slot) => ({
+        ...slot,
+        day: schedule.days.find((day) => day.id === slot.day),
+        type: schedule.types.find((type) => type.id === slot.type),
+      }))
+  : [];
+const mobileSrc = hero.image.src?.replace(/\.webp$/, '-mobile.webp');
+
+const actions = [
+  { ...hero.primaryCta, primary: true },
+  { ...hero.secondaryCta, primary: false },
+];
+---
+
+<section class="p-hero">
+  <div class="p-wrap p-hero__grid">
+    <h1 class="p-hero__title p-hero__word" aria-label={hero.title}>
+      <span class="p-hero__outline" aria-hidden="true">{outline}</span>
+    </h1>
+    <figure class="p-hero__media">
+      <picture>
+        {mobileSrc && <source media="(max-width: 63.99rem)" srcset={mobileSrc} />}
+        <img src={hero.image.src} alt={hero.image.alt} width="1536" height="1024" loading="eager" fetchpriority="high" decoding="async" />
+      </picture>
+    </figure>
+    <div class="p-hero__aside">
+      <address class="p-hero__place">
+        <span>{company.address}, {company.city}</span>
+        {hourLines.map((line) => <span>{line}</span>)}
+      </address>
+      {freeSlots.length > 0 && (
+        <div class="p-hero__slots">
+          <p class="p-hero__slots-title">{hero.slotsTitle}</p>
+          <ul>
+            {freeSlots.map((slot) => (
+              <li>
+                <a href={hero.primaryCta.href}>
+                  <span class="p-hero__slot-when">{slot.day?.short} {slot.time}</span>
+                  <span class="p-hero__slot-what">
+                    {slot.type?.label}
+                    <small>{slot.type?.with}, {slot.type?.duration} min</small>
+                  </span>
+                  <PulseIcon name="arrow" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <p class="p-hero__desc">{hero.description}</p>
+      <div class="p-hero__actions">
+        {actions.map((cta) => (
+          <a class:list={['p-btn', !cta.primary && 'p-btn--ghost']} href={cta.href}>
+            {cta.label}
+            {cta.primary && <PulseIcon name="arrow" />}
+          </a>
+        ))}
+      </div>
+    </div>
+    <div class="p-hero__copy">
+      <p class="p-hero__title p-hero__rest" aria-hidden="true">{rest}</p>
+      <div class="p-hero__actions">
+        <a class="p-btn" href={hero.primaryCta.href}>{hero.primaryCta.label}<PulseIcon name="arrow" /></a>
+      </div>
+      <p class="p-hero__desc">{hero.description}</p>
+    </div>
+  </div>
+</section>

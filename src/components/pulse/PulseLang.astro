@@ -1,0 +1,22 @@
+---
+// Przełącznik prowadzi do tej samej strony w innym języku.
+import { getContent } from '@data';
+import { getLocale, localeMeta, locales } from '@/i18n/config';
+import { currentRoute, routePath } from '@/i18n/routes';
+
+const locale = getLocale(Astro);
+const { header } = getContent(locale);
+const route = currentRoute(Astro.url);
+---
+
+<nav class="p-lang" aria-label={header.aria.language}>
+  {locales.map((code) => (
+    <a
+      href={routePath(route?.id ?? 'home', code)}
+      hreflang={localeMeta[code].hreflang}
+      lang={localeMeta[code].hreflang}
+      aria-current={code === locale ? 'true' : undefined}
+      aria-label={localeMeta[code].label}
+    >{localeMeta[code].short}</a>
+  ))}
+</nav>

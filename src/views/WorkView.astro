@@ -1,0 +1,61 @@
+---
+// Historie zmian w pełnej wersji: każda z planem tygodnia w skrócie (siedem dni w rzędzie).
+// Opisują nawyki i organizację, bez kilogramów i zdjęć sylwetek.
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import PageHead from '@components/pulse/PageHead.astro';
+import NextStep from '@components/pulse/NextStep.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+type Story = {
+  title: string;
+  person: string;
+  start: string;
+  agreed: string;
+  week: string;
+  story: string;
+  plan: { day: string; text: string }[];
+  image?: { src: string; alt: string };
+};
+
+const locale = getLocale(Astro);
+const { workPage, stories: storyLabels, hero, firstSession } = getContent(locale);
+const page = workPage as typeof workPage & { stories?: Story[] };
+const planLabel = locale === 'pl' ? 'Plan tygodnia' : 'Week plan';
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHead title={page.title} lead={page.lead} crumbs={[{ label: page.label }]} image={page.heroImage} />
+  <section class="p-cases">
+    <div class="p-wrap p-cases__list">
+      {(page.stories ?? []).map((story, index) => (
+        <article class:list={['p-case', story.image && 'has-media', index % 2 === 1 && 'is-flipped']} aria-labelledby={`case-${index}`}>
+          {story.image && <figure class="p-case__media"><img src={story.image.src} alt={story.image.alt} loading="lazy" decoding="async" /></figure>}
+          <div class="p-case__body">
+            <p class="p-case__person">{story.person}</p>
+            <h2 class="p-case__title" id={`case-${index}`}>{story.title}</h2>
+            <p class="p-case__story">{story.story}</p>
+            <dl class="p-story__parts p-case__parts">
+              <div><dt>{storyLabels.startLabel}</dt><dd>{story.start}</dd></div>
+              <div><dt>{storyLabels.agreedLabel}</dt><dd>{story.agreed}</dd></div>
+              <div><dt>{storyLabels.weekLabel}</dt><dd>{story.week}</dd></div>
+            </dl>
+          </div>
+          <div class="p-case__plan">
+            <h3 class="p-case__plan-title">{planLabel}</h3>
+            <ol class="p-week">
+              {story.plan.map((day) => (
+                <li class:list={['p-week__day', /^(wolne|rest|free)/i.test(day.text) && 'is-rest']}>
+                  <span class="p-week__name">{day.day}</span>
+                  <span class="p-week__text">{day.text}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+  <NextStep title={firstSession.title} text={firstSession.description} primary={hero.primaryCta} />
+</Layout>

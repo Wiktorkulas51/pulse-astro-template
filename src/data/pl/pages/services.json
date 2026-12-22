@@ -1,0 +1,145 @@
+{
+  "seo": {
+    "title": "Oferta i ceny | Pulse Studio Treningu",
+    "description": "Osiem form współpracy z Pulse w Warszawie: trening 1:1 i w parze, plan i opieka online, konsultacja dietetyczna i jadłospis. Ceny brutto w PLN."
+  },
+  "label": "Oferta i ceny",
+  "tagline": "Pulse Studio Treningu w Warszawie.",
+  "title": "Trening i jedzenie, które pasują do Twojego dnia.",
+  "lead": "Zacznij od pojedynczego spotkania albo wybierz miesięczny pakiet. Wszystkie ceny są brutto i podane w PLN.",
+  "table": {
+    "caption": "Wszystkie formy współpracy",
+    "columns": {
+      "name": "Forma",
+      "scope": "Zakres",
+      "contact": "Kontakt między spotkaniami",
+      "forWhom": "Dla kogo",
+      "price": "Cena"
+    },
+    "rows": [
+      {
+        "name": "Trening 1:1",
+        "href": "/services/personal-training/",
+        "duration": "60 min",
+        "scope": "Technika i ćwiczenia dobrane do Twojego punktu startu",
+        "contact": "Brak, pytania na treningu",
+        "forWhom": "Dla początkujących i osób wracających do ruchu",
+        "price": "200 zł"
+      },
+      {
+        "name": "Trening w parze",
+        "href": "/services/personal-training/",
+        "duration": "60 min",
+        "scope": "Wspólny termin, osobny dobór ćwiczeń",
+        "contact": "Brak, pytania na treningu",
+        "forWhom": "Dla dwóch osób, które chcą trenować razem",
+        "price": "280 zł za dwie osoby"
+      },
+      {
+        "name": "Miesiąc z Pulse",
+        "href": "/services/personal-training/",
+        "duration": "4 tygodnie",
+        "scope": "Cztery treningi 1:1 i plan między spotkaniami",
+        "contact": "Pytania w dni robocze, odpowiedź do dwóch dni roboczych",
+        "forWhom": "Dla osób, które chcą stałego wsparcia przez miesiąc",
+        "price": "760 zł"
+      },
+      {
+        "name": "Plan online",
+        "href": "/services/online-training/",
+        "duration": "4 tygodnie",
+        "scope": "Plan ćwiczeń, instrukcje i jedna aktualizacja",
+        "contact": "Pytania w dni robocze, odpowiedź do dwóch dni roboczych",
+        "forWhom": "Dla osób, które trenują same i chcą konkretnego planu",
+        "price": "249 zł"
+      },
+      {
+        "name": "Opieka online",
+        "href": "/services/online-training/",
+        "duration": "4 tygodnie",
+        "scope": "Plan i cztery cotygodniowe omówienia",
+        "contact": "Pytania w dni robocze, omówienie co tydzień",
+        "forWhom": "Dla osób, które chcą regularnego wsparcia zdalnie",
+        "price": "399 zł"
+      },
+      {
+        "name": "Konsultacja dietetyczna",
+        "href": "/services/nutrition/",
+        "duration": "60 min",
+        "scope": "Posiłki, rytm dnia i pierwsze zmiany",
+        "contact": "Pytania po konsultacji w dni robocze",
+        "forWhom": "Dla osób, które chcą uporządkować jedzenie w zwykłym tygodniu",
+        "price": "220 zł"
+      },
+      {
+        "name": "Jadłospis na 7 dni",
+        "href": "/services/nutrition/",
+        "duration": "jednorazowo",
+        "scope": "Posiłki na tydzień, lista zakupów i zamienniki",
+        "contact": "Pytania o plan w dni robocze",
+        "forWhom": "Dla osób po konsultacji, które potrzebują planu na tydzień",
+        "price": "250 zł"
+      },
+      {
+        "name": "Konsultacja i jadłospis",
+        "href": "/services/nutrition/",
+        "duration": "60 min i jadłospis",
+        "scope": "Konsultacja, jadłospis i jedna korekta",
+        "contact": "Pytania w dni robocze, odpowiedź do dwóch dni roboczych",
+        "forWhom": "Dla osób, które chcą pełnego startu z jedzeniem",
+        "price": "450 zł"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Trening i jedzenie razem",
+      "body": "Wiele osób łączy Miesiąc z Pulse z konsultacją u Michała. Anna i Michał wymieniają się notatkami ze spotkań, więc jadłospis pasuje do dni treningowych, a Ty nie opowiadasz wszystkiego dwa razy."
+    },
+    {
+      "heading": "Płatność i faktury",
+      "body": "Za pojedyncze spotkania płacisz w studiu kartą albo BLIKIEM. Pakiety opłacasz przelewem przed pierwszym spotkaniem. Na prośbę wystawiamy fakturę VAT na firmę, wystarczy dopisać dane firmy w wiadomości."
+    },
+    {
+      "heading": "Zmiana terminu i przerwy",
+      "body": "Każde spotkanie przełożysz bez opłaty do 24 godzin przed nim. W razie choroby albo wyjazdu zawieszamy pakiet do dwóch tygodni, a pozostałe spotkania czekają na Ciebie."
+    }
+  ],
+  "principles": {
+    "title": "Co wybrać na start",
+    "items": [
+      {
+        "title": "Zaczynasz od zera",
+        "text": "Umów jeden trening 1:1. Po godzinie Anna zna Twój punkt wyjścia, a Ty wiesz, czy wolisz studio, czy ćwiczenia w domu."
+      },
+      {
+        "title": "Chcesz trenować z kimś",
+        "text": "Trening w parze kosztuje 280 zł za dwie osoby. Macie wspólny termin, a każde z Was dostaje ćwiczenia dopasowane do swojego poziomu."
+      },
+      {
+        "title": "Ćwiczysz samodzielnie i potrzebujesz planu",
+        "text": "Plan online to cztery tygodnie ćwiczeń z instrukcjami. Wybierz opiekę online, jeśli chcesz omówienia co tydzień."
+      },
+      {
+        "title": "Najtrudniejsze jest jedzenie",
+        "text": "Zacznij od konsultacji dietetycznej. Jeśli potrzebujesz gotowego tygodnia posiłków, dodaj jadłospis na 7 dni z listą zakupów."
+      }
+    ]
+  },
+  "pick": {
+    "title": "Nie wiesz, od czego zacząć?",
+    "text": "Zacznij od pierwszego treningu 1:1, a po nim wspólnie wybierzemy formę.",
+    "cta": {
+      "label": "Wybierz termin z grafiku",
+      "href": "/#schedule"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/studio.webp",
+    "alt": "Wnętrze studia Pulse z matami i sprzętem do treningu"
+  },
+  "cta": {
+    "label": "Wybierz termin z grafiku",
+    "href": "/#schedule"
+  }
+}

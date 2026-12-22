@@ -1,0 +1,145 @@
+{
+  "seo": {
+    "title": "Training formats and prices in PLN | Pulse Training Studio",
+    "description": "Eight ways to work with Pulse in Warsaw: personal and partner training, online plans and coaching, nutrition consultations and meal plans. Gross prices in PLN."
+  },
+  "label": "Services and prices",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "Training and meals that fit your day.",
+  "lead": "Start with a single session or choose a monthly package. All prices are gross and in PLN.",
+  "table": {
+    "caption": "All ways to work with us",
+    "columns": {
+      "name": "Format",
+      "scope": "Scope",
+      "contact": "Contact between sessions",
+      "forWhom": "For whom",
+      "price": "Price"
+    },
+    "rows": [
+      {
+        "name": "Personal training 1:1",
+        "href": "/services/personal-training/",
+        "duration": "60 min",
+        "scope": "Technique and exercises matched to your starting point",
+        "contact": "None, questions during training",
+        "forWhom": "Beginners and people returning to exercise",
+        "price": "PLN 200"
+      },
+      {
+        "name": "Partner training",
+        "href": "/services/personal-training/",
+        "duration": "60 min",
+        "scope": "A shared time slot, separate choice of exercises",
+        "contact": "None, questions during training",
+        "forWhom": "Two people who want to train together",
+        "price": "PLN 280 for two people"
+      },
+      {
+        "name": "A month with Pulse",
+        "href": "/services/personal-training/",
+        "duration": "4 weeks",
+        "scope": "Four 1:1 sessions and a plan between them",
+        "contact": "Questions on working days, reply within two working days",
+        "forWhom": "People who want steady support for a month",
+        "price": "PLN 760"
+      },
+      {
+        "name": "Online training plan",
+        "href": "/services/online-training/",
+        "duration": "4 weeks",
+        "scope": "Exercise plan, instructions and one update",
+        "contact": "Questions on working days, reply within two working days",
+        "forWhom": "People who train alone and want a clear plan",
+        "price": "PLN 249"
+      },
+      {
+        "name": "Online coaching",
+        "href": "/services/online-training/",
+        "duration": "4 weeks",
+        "scope": "Plan and four weekly reviews",
+        "contact": "Questions on working days, a review every week",
+        "forWhom": "People who want regular remote support",
+        "price": "PLN 399"
+      },
+      {
+        "name": "Nutrition consultation",
+        "href": "/services/nutrition/",
+        "duration": "60 min",
+        "scope": "Meals, daily rhythm and first changes",
+        "contact": "Questions after the consultation on working days",
+        "forWhom": "People who want order in everyday meals",
+        "price": "PLN 220"
+      },
+      {
+        "name": "Seven-day meal plan",
+        "href": "/services/nutrition/",
+        "duration": "one-time",
+        "scope": "Meals for a week, a shopping list and swaps",
+        "contact": "Questions about the plan on working days",
+        "forWhom": "People after a consultation who need a weekly plan",
+        "price": "PLN 250"
+      },
+      {
+        "name": "Consultation and meal plan",
+        "href": "/services/nutrition/",
+        "duration": "60 min and a meal plan",
+        "scope": "Consultation, meal plan and one adjustment",
+        "contact": "Questions on working days, reply within two working days",
+        "forWhom": "People who want a full start with food",
+        "price": "PLN 450"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Training and food together",
+      "body": "Many people combine a month with Pulse and a consultation with Michał. Anna and Michał share notes from your sessions, so the meal plan fits your training days and you do not repeat your story twice."
+    },
+    {
+      "heading": "Payment and invoices",
+      "body": "Single sessions are paid at the studio by card or BLIK. Packages are paid in advance by bank transfer before the first session. We issue a VAT invoice for a company on request, just add the company details to your message."
+    },
+    {
+      "heading": "Rescheduling and breaks",
+      "body": "Move any session free of charge up to 24 hours before it. If you are ill or travelling, we pause a package for up to two weeks and the remaining sessions wait for you."
+    }
+  ],
+  "principles": {
+    "title": "Which format fits you",
+    "items": [
+      {
+        "title": "You are starting from zero",
+        "text": "Book a single 1:1 session. After an hour Anna knows your starting point, and you know whether you prefer the studio or training at home."
+      },
+      {
+        "title": "You want to train with someone",
+        "text": "Partner training costs PLN 280 for two people. You share the time slot, and each of you gets exercises matched to your own level."
+      },
+      {
+        "title": "You train alone and need a plan",
+        "text": "The online training plan gives you four weeks of exercises with instructions. Choose online coaching if you want a review every week."
+      },
+      {
+        "title": "Food is the hardest part",
+        "text": "Start with a nutrition consultation. If you need a ready week of meals, add the seven-day meal plan with a shopping list."
+      }
+    ]
+  },
+  "pick": {
+    "title": "Not sure where to start?",
+    "text": "Start with a first 1:1 session, and after it we choose the format together.",
+    "cta": {
+      "label": "Pick a time from the schedule",
+      "href": "/#schedule"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/studio.webp",
+    "alt": "Interior of the Pulse studio with mats and training equipment"
+  },
+  "cta": {
+    "label": "Pick a time from the schedule",
+    "href": "/#schedule"
+  }
+}

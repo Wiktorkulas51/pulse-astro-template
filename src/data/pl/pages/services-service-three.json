@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Dietetyka | Pulse Studio Treningu",
+    "description": "Konsultacja dietetyczna i siedmiodniowy jadłospis w Pulse. Zakres spotkania i ceny brutto w PLN."
+  },
+  "label": "Dietetyka",
+  "tagline": "Pulse Studio Treningu w Warszawie.",
+  "title": "Jedzenie, które da się pogodzić z codziennością.",
+  "lead": "Michał pomaga przyjrzeć się posiłkom, zakupom i rytmowi dnia. Bez listy zakazów na start, z miejscem na Twoje preferencje.",
+  "facts": [
+    { "label": "Czas", "value": "60 min" },
+    { "label": "Cena", "value": "od 220 zł" },
+    { "label": "Prowadzi", "value": "Michał" }
+  ],
+  "options": {
+    "title": "Konsultacja czy jadłospis?",
+    "items": [
+      {
+        "name": "Konsultacja dietetyczna",
+        "price": "220 zł",
+        "period": "za 60 min",
+        "points": [
+          "Rozmowa o posiłkach i preferencjach",
+          "Podsumowanie ustalonych kroków",
+          "Bez dokumentacji medycznej"
+        ]
+      },
+      {
+        "name": "Jadłospis na 7 dni",
+        "price": "250 zł",
+        "period": "jednorazowo",
+        "points": [
+          "Posiłki na siedem dni",
+          "Lista zakupów i proste zamienniki",
+          "Jedna korekta w ciągu dwóch tygodni"
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "title": "Przebieg konsultacji",
+    "items": [
+      {
+        "time": "0 do 15 min",
+        "title": "Posiłki w zwykłym dniu",
+        "text": "Michał pyta, co jesz i o jakich porach, bez oceniania. Liczy się rytm dnia, a nie idealny jadłospis."
+      },
+      {
+        "time": "15 do 30 min",
+        "title": "Zakupy i budżet",
+        "text": "Rozmawiacie o tym, gdzie kupujesz, ile możesz wydać i jakie produkty już lubisz."
+      },
+      {
+        "time": "30 do 45 min",
+        "title": "Preferencje i gotowanie",
+        "text": "Ustalacie, ile czasu masz na gotowanie i jakie potrawy pasują do Twojego tygodnia."
+      },
+      {
+        "time": "45 do 60 min",
+        "title": "Pierwsze kroki",
+        "text": "Dostajesz podsumowanie kilku ustaleń, które możesz wprowadzić od razu."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Zamienniki i lista zakupów",
+      "body": "Do każdego posiłku dostajesz prosty zamiennik o podobnym składzie, więc łatwo zmienisz produkt, gdy go zabraknie. Lista zakupów mieści się na jednej stronie i jest ułożona według działów sklepu.",
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Dłonie przygotowują kaszę i warzywa w misce w domowej kuchni"
+      }
+    },
+    {
+      "heading": "Korekty jadłospisu",
+      "body": "Jedna korekta preferencji jest w cenie jadłospisu. Konsultacja i jadłospis razem w pakiecie kosztują 450 zł brutto, a korekta zgłaszana jest w ciągu dwóch tygodni od przekazania planu."
+    },
+    {
+      "heading": "Czego nie robimy",
+      "body": "Nie leczymy i nie interpretujemy wyników badań. Gdy potrzebujesz diagnostyki, kierujemy Cię do lekarza lub specjalisty. Nie obiecujemy zmiany masy ciała w określonym terminie."
+    }
+  ],
+  "next": {
+    "title": "Zacznij od jednej konsultacji.",
+    "text": "Wybierz termin, a na spotkaniu ustalimy, czy potrzebny jest też jadłospis.",
+    "primary": {
+      "label": "Wybierz termin z grafiku",
+      "href": "/#schedule"
+    },
+    "secondary": {
+      "label": "Porównaj wszystkie formy",
+      "href": "/services/"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/nutrition-consultation.webp",
+    "alt": "Dietetyk Michał rozmawia o posiłkach przy stole"
+  },
+  "cta": {
+    "label": "Umów konsultację",
+    "href": "/#first-session"
+  }
+}

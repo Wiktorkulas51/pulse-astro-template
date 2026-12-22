@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "label": "Grafik",
+      "href": "/#schedule"
+    },
+    {
+      "label": "Pakiety",
+      "href": "/#packages"
+    },
+    {
+      "label": "Historie",
+      "href": "/transformations/"
+    },
+    {
+      "label": "Zespół",
+      "href": "/about/"
+    }
+  ],
+  "cta": {
+    "label": "Pierwszy trening",
+    "href": "/#first-session",
+    "hoverLabel": "Pierwszy trening"
+  },
+  "aria": {
+    "menuOpen": "Otwórz menu Pulse",
+    "menuClose": "Zamknij menu Pulse",
+    "menuExpand": "Rozwiń menu Pulse",
+    "navMain": "Nawigacja główna Pulse",
+    "drawer": "Menu strony Pulse",
+    "language": "Język strony"
+  },
+  "menu": {
+    "label": "Menu",
+    "closeLabel": "Zamknij",
+    "scheduleLabel": "Grafik",
+    "scheduleHref": "/#schedule",
+    "servicesTitle": "Usługi",
+    "hoursTitle": "Grafik studia",
+    "callLabel": "Zadzwoń"
+  }
+}

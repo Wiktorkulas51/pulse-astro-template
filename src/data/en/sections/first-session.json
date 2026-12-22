@@ -1,0 +1,52 @@
+{
+  "title": "Your first session.",
+  "description": "Pick a time, tell us your goal and how to reach you, and we will call back to confirm the details.",
+  "selectedLabel": "Selected time",
+  "emptySelection": "No time selected. Pick an hour from the schedule or write when you are free.",
+  "changeLabel": "Change",
+  "changeHref": "/#schedule",
+  "goalLegend": "Your goal",
+  "goals": [
+    { "value": "lose", "label": "Lose weight" },
+    { "value": "strength", "label": "Strength and fitness" },
+    { "value": "return", "label": "Return to exercise" },
+    { "value": "food", "label": "Food" }
+  ],
+  "fields": {
+    "name": { "label": "Name", "placeholder": "e.g. Kasia" },
+    "contact": { "label": "Phone or email", "placeholder": "e.g. 500 000 000" },
+    "experience": {
+      "label": "Experience",
+      "options": ["Starting from zero", "I exercise sometimes", "I exercise regularly"]
+    },
+    "message": {
+      "label": "Message",
+      "placeholder": "Tell us what worries you or what you expect. Please do not share health details."
+    }
+  },
+  "requiredError": "This field is required.",
+  "consentNote": "By sending this request, you agree to be contacted about your first session and confirm that you have read the privacy policy.",
+  "privacyLabel": "privacy policy",
+  "privacyHref": "/privacy-policy/",
+  "submitLabel": "Send request",
+  "successTitle": "Thank you, your request is ready.",
+  "successText": "The form has no recipient connected yet, so nothing was sent. To book your first session, please call +48 22 418 27 60.",
+  "questions": [
+    {
+      "q": "Can I manage without being in shape?",
+      "a": "Yes. The first session is about learning the exercises and your pace, not testing your fitness. The trainer adjusts the load to how you feel."
+    },
+    {
+      "q": "What should I bring to the first session?",
+      "a": "Comfortable clothes, flat-soled shoes, a water bottle and a towel. We will go over the rest during the call."
+    },
+    {
+      "q": "How do I change the time?",
+      "a": "Write or call at least 24 hours before the session. Changing the time within that window is free."
+    }
+  ],
+  "image": {
+    "src": "/images/demo/studio.webp",
+    "alt": "Interior of the Pulse studio with mats and training equipment"
+  }
+}

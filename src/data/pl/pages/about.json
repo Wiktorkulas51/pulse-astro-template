@@ -1,0 +1,83 @@
+{
+  "seo": {
+    "title": "O studiu Pulse | Pulse Studio Treningu",
+    "description": "Poznaj Annę i Michała, zespół Pulse w Warszawie. Indywidualny plan, spokojny start i jasne zasady współpracy."
+  },
+  "label": "O studiu Pulse",
+  "tagline": "Pulse Studio Treningu w Warszawie.",
+  "title": "Ruch zaczyna się od człowieka.",
+  "lead": "Pulse to kameralne studio w Warszawie dla osób w wieku 25 do 45 lat, które zaczynają albo wracają do ćwiczeń. Pracujemy 1:1, w parach i online.",
+  "people": [
+    {
+      "name": "Anna",
+      "role": "Trenerka personalna",
+      "image": {
+        "src": "/images/demo/trainer-portrait.webp",
+        "alt": "Portret trenerki Anny w jasnym tle studia"
+      },
+      "paragraphs": [
+        "Prowadzi treningi 1:1 i w parach oraz przygotowuje plany online. Pracuje z osobami, które zaczynają albo wracają do ruchu.",
+        "Pierwsze spotkanie traktuje jak naukę ruchu, a nie test formy. Tłumaczy każde ćwiczenie i pyta o trudności przed kolejnym krokiem."
+      ],
+      "principle": "Pierwszy trening to nauka ruchu, nie test formy.",
+      "topics": ["Trening 1:1", "W parach", "Plan online"]
+    },
+    {
+      "name": "Michał",
+      "role": "Dietetyk",
+      "image": {
+        "src": "/images/demo/dietitian-portrait.webp",
+        "alt": "Portret dietetyka Michała w jasnym tle studia"
+      },
+      "paragraphs": [
+        "Prowadzi konsultacje dietetyczne i przygotowuje jadłospisy dopasowane do pracy, czasu i budżetu. Pomaga zamienić zasady w posiłki, które da się zjeść w zwykłym tygodniu.",
+        "Nie zaczyna od listy zakazów. Zaczyna od tego, co już jesz, i proponuje jedną zmianę, którą da się utrzymać."
+      ],
+      "principle": "Zmiany w jedzeniu zaczynamy od jednej rzeczy, którą da się utrzymać.",
+      "topics": ["Konsultacja", "Jadłospis", "Zakupy i zamienniki"]
+    }
+  ],
+  "studio": {
+    "title": "Studio na Mokotowie",
+    "text": "Pulse mieści się przy ul. Puławskiej, w spokojnej części Mokotowa. Jedna sala i stała liczba zajęć sprawiają, że nikt nie czeka w kolejce do sprzętu.",
+    "image": {
+      "src": "/images/demo/studio.webp",
+      "alt": "Kameralne wnętrze studia Pulse z matami i sprzętem"
+    },
+    "facts": [
+      { "label": "Adres", "value": "ul. Puławska 112" },
+      { "label": "Dojazd", "value": "Metro Wierzbno, 6 min pieszo" },
+      { "label": "Przestrzeń", "value": "Jedna sala, bez tłumu" },
+      { "label": "Godziny", "value": "Pon. do pt. 7:00 do 21:00, sob. 8:00 do 14:00" }
+    ]
+  },
+  "principles": {
+    "title": "Jak pracujemy z początkującymi",
+    "items": [
+      {
+        "title": "Zaczynamy od punktu startu",
+        "text": "Pierwsze spotkania służą poznaniu ruchu i samopoczucia. Nie sprawdzamy formy na czas."
+      },
+      {
+        "title": "Jedna zmiana naraz",
+        "text": "Ustalamy jeden nawyk na kilka tygodni, zamiast zmieniać wszystko od razu."
+      },
+      {
+        "title": "Pytania między spotkaniami",
+        "text": "Pytania o plan wysyłasz w dni robocze, a odpowiedź dostajesz do dwóch dni roboczych."
+      },
+      {
+        "title": "Jasne zasady",
+        "text": "Ceny są brutto i znane przed startem. Zmianę terminu bez kosztu zgłosisz do 24 godzin przed sesją."
+      }
+    ]
+  },
+  "heroImage": {
+    "src": "/images/demo/team.webp",
+    "alt": "Trenerka Anna i dietetyk Michał w studiu Pulse"
+  },
+  "cta": {
+    "label": "Porozmawiajmy o Twoim planie",
+    "href": "/contact/"
+  }
+}

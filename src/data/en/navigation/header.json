@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "label": "Schedule",
+      "href": "/#schedule"
+    },
+    {
+      "label": "Packages",
+      "href": "/#packages"
+    },
+    {
+      "label": "Stories",
+      "href": "/transformations/"
+    },
+    {
+      "label": "Team",
+      "href": "/about/"
+    }
+  ],
+  "cta": {
+    "label": "First session",
+    "href": "/#first-session",
+    "hoverLabel": "First session"
+  },
+  "aria": {
+    "menuOpen": "Open Pulse menu",
+    "menuClose": "Close Pulse menu",
+    "menuExpand": "Expand Pulse menu",
+    "navMain": "Pulse main navigation",
+    "drawer": "Pulse website menu",
+    "language": "Website language"
+  },
+  "menu": {
+    "label": "Menu",
+    "closeLabel": "Close",
+    "scheduleLabel": "Schedule",
+    "scheduleHref": "/#schedule",
+    "servicesTitle": "Services",
+    "hoursTitle": "Studio hours",
+    "callLabel": "Call us"
+  }
+}

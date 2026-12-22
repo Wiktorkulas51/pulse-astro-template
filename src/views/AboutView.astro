@@ -1,0 +1,73 @@
+---
+// O nas: Anna i Michał w dużych portretach z dłuższym opisem, studio z faktami, zasady pracy z początkującymi.
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import PageHead from '@components/pulse/PageHead.astro';
+import NextStep from '@components/pulse/NextStep.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+type Image = { src: string; alt: string };
+type AboutPage = {
+  people?: { name: string; role: string; image: Image; paragraphs: string[]; principle: string; topics: string[] }[];
+  studio?: { title: string; text: string; image: Image; facts: { label: string; value: string }[] };
+  principles?: { title: string; items: { title: string; text: string }[] };
+};
+
+const { aboutPage, hero, firstSession } = getContent(getLocale(Astro));
+const page = aboutPage as typeof aboutPage & AboutPage;
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHead title={page.title} lead={page.lead} crumbs={[{ label: page.label }]} image={page.heroImage} />
+
+  {page.people && (
+    <section class="p-people">
+      <div class="p-wrap p-people__list">
+        {page.people.map((person, index) => (
+          <article class:list={['p-person', index % 2 === 1 && 'is-flipped']} aria-labelledby={`person-${index}`}>
+            <figure class="p-person__photo"><img src={person.image.src} alt={person.image.alt} loading="lazy" decoding="async" /></figure>
+            <div class="p-person__text">
+              <h2 class="p-member__name" id={`person-${index}`}>{person.name}</h2>
+              <p class="p-member__role">{person.role}</p>
+              {person.paragraphs.map((paragraph) => <p class="p-person__para">{paragraph}</p>)}
+              <p class="p-member__principle">{person.principle}</p>
+              <ul class="p-member__topics">{person.topics.map((topic) => <li>{topic}</li>)}</ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {page.principles && (
+    <section class="p-principles" aria-labelledby="principles-title">
+      <div class="p-wrap p-principles__grid">
+        <h2 class="p-h2" id="principles-title">{page.principles.title}</h2>
+        {page.principles.items.map((item) => (
+          <div class="p-principle">
+            <h3 class="p-principle__title">{item.title}</h3>
+            <p class="p-principle__text">{item.text}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {page.studio && (
+    <section class="p-studio" aria-labelledby="studio-title">
+      <div class="p-wrap p-studio__grid">
+        <figure class="p-studio__media"><img src={page.studio.image.src} alt={page.studio.image.alt} loading="lazy" decoding="async" /></figure>
+        <div class="p-studio__text">
+          <h2 class="p-h2" id="studio-title">{page.studio.title}</h2>
+          <p class="p-lead">{page.studio.text}</p>
+          <dl class="p-head__facts p-studio__facts">
+            {page.studio.facts.map((fact) => <div><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
+          </dl>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <NextStep title={firstSession.title} text={firstSession.description} primary={hero.primaryCta} />
+</Layout>

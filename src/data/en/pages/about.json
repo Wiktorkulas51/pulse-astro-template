@@ -1,0 +1,83 @@
+{
+  "seo": {
+    "title": "Our trainer and dietitian in Warsaw | Pulse Training Studio",
+    "description": "Meet Anna and Michał, the Pulse team in Warsaw. We agree an individual plan, a manageable start and clear working arrangements from the first session."
+  },
+  "label": "About Pulse",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "Movement starts with the person.",
+  "lead": "Pulse is a small studio in Warsaw for people aged 25 to 45 who are starting or returning to exercise. We work one-to-one, in pairs and online.",
+  "people": [
+    {
+      "name": "Anna",
+      "role": "Personal trainer",
+      "image": {
+        "src": "/images/demo/trainer-portrait.webp",
+        "alt": "Portrait of trainer Anna against a light studio background"
+      },
+      "paragraphs": [
+        "Anna leads one-to-one and partner sessions and prepares online plans. She works with people who are starting or returning to movement.",
+        "She treats the first session as learning to move, not as a fitness test. She explains each exercise and asks about difficulties before the next step."
+      ],
+      "principle": "The first session is about learning to move, not a fitness test.",
+      "topics": ["Personal training 1:1", "Partner training", "Online plan"]
+    },
+    {
+      "name": "Michał",
+      "role": "Dietitian",
+      "image": {
+        "src": "/images/demo/dietitian-portrait.webp",
+        "alt": "Portrait of dietitian Michał against a light studio background"
+      },
+      "paragraphs": [
+        "Michał runs nutrition consultations and prepares meal plans matched to work, time and budget. He helps turn rules into meals you can eat in an ordinary week.",
+        "He does not start with a list of bans. He starts with what you already eat and suggests one change you can keep."
+      ],
+      "principle": "We start food changes with one thing you can keep up.",
+      "topics": ["Consultation", "Meal plan", "Shopping and swaps"]
+    }
+  ],
+  "studio": {
+    "title": "A studio in Mokotów",
+    "text": "Pulse is on ul. Puławska, in a quiet part of Mokotów. One room and a fixed number of sessions mean nobody waits in line for equipment.",
+    "image": {
+      "src": "/images/demo/studio.webp",
+      "alt": "Small Pulse studio interior with mats and equipment"
+    },
+    "facts": [
+      { "label": "Address", "value": "ul. Puławska 112" },
+      { "label": "Getting there", "value": "Metro Wierzbno, 6 min walk" },
+      { "label": "Space", "value": "One room, no crowds" },
+      { "label": "Hours", "value": "Mon to Fri 7:00 am to 9:00 pm, Sat 8:00 am to 2:00 pm" }
+    ]
+  },
+  "principles": {
+    "title": "How we work with beginners",
+    "items": [
+      {
+        "title": "We start from where you are",
+        "text": "The first sessions are for learning movement and how you feel. We do not test your fitness."
+      },
+      {
+        "title": "One change at a time",
+        "text": "We agree on one habit for a few weeks instead of changing everything at once."
+      },
+      {
+        "title": "Questions between sessions",
+        "text": "Send questions about your plan on working days and get a reply within two working days."
+      },
+      {
+        "title": "Clear terms",
+        "text": "Prices are gross and known before you start. You can reschedule free of charge up to 24 hours before a session."
+      }
+    ]
+  },
+  "heroImage": {
+    "src": "/images/demo/team.webp",
+    "alt": "Trainer Anna and dietitian Michał in the Pulse studio"
+  },
+  "cta": {
+    "label": "Talk about your plan",
+    "href": "/contact/"
+  }
+}

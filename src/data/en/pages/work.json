@@ -1,0 +1,125 @@
+{
+  "seo": {
+    "title": "Stories of change in Warsaw | Pulse Training Studio",
+    "description": "Situations people bring to Pulse when returning to movement. We describe habits and the week, with no promised results or before-and-after photos."
+  },
+  "label": "Stories of change",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "Small steps. Different starting points.",
+  "lead": "Below are the situations we work with. We describe habits and how the week is organised, not body results, and we do not show before-and-after photos.",
+  "stories": [
+    {
+      "title": "Returning after a break",
+      "person": "Kasia, 34",
+      "start": "After several years away, she returns to exercise and does not know where to begin.",
+      "agreed": "Two short sessions a week and learning the basic movements. No measuring progress in the first month.",
+      "week": "We set a fixed training time in the first half of the week, and home exercises became a short routine.",
+      "story": "Kasia started from zero, so the first weeks were about technique and a calm pace. Together we picked a time that did not clash with work and a short plan for days without the studio. After a few weeks she began to notice on her own when she has more energy.",
+      "plan": [
+        { "day": "Mon", "text": "Home exercises, 15 min" },
+        { "day": "Tue", "text": "Off" },
+        { "day": "Wed", "text": "1:1 training, 6:00 pm" },
+        { "day": "Thu", "text": "Walk, 30 min" },
+        { "day": "Fri", "text": "Off" },
+        { "day": "Sat", "text": "Home exercises, 15 min" },
+        { "day": "Sun", "text": "Off" }
+      ],
+      "image": {
+        "src": "/images/demo/progress-session.webp",
+        "alt": "Trainer reviews exercises with a client during a studio session"
+      }
+    },
+    {
+      "title": "Partner training",
+      "person": "Marek, 39",
+      "start": "Trains with a partner, but the pace and load differ for each of them.",
+      "agreed": "A shared time once a week and a separate choice of exercises for each person.",
+      "week": "The pair chose an hour that suits both and planned shared meals on training days.",
+      "story": "Marek and his partner wanted to train together, but their experience was different. They got a separate choice of exercises in the same time slot. The biggest change was a fixed hour, because before they kept cancelling at the last minute.",
+      "plan": [
+        { "day": "Mon", "text": "Off" },
+        { "day": "Tue", "text": "Partner training, 7:00 pm" },
+        { "day": "Wed", "text": "Walk, 20 min" },
+        { "day": "Thu", "text": "Off" },
+        { "day": "Fri", "text": "Cooking for two days" },
+        { "day": "Sat", "text": "Home exercises, 20 min" },
+        { "day": "Sun", "text": "Off" }
+      ],
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Two people exercise in the studio under a trainer's supervision"
+      }
+    },
+    {
+      "title": "A meal plan for shift work",
+      "person": "Paweł, 41",
+      "start": "Works shifts and eats at random times.",
+      "agreed": "Three fixed meals a week and a shopping list that does not need planning every evening.",
+      "week": "We agreed what to buy for two weeks and how to prepare a meal for work in ten minutes.",
+      "story": "Paweł works in shifts, so the plan had to work with changing hours. Instead of a rigid menu, we set three fixed meals and a shopping list for two weeks. Each week we review what worked and what is worth simplifying.",
+      "plan": [
+        { "day": "Mon", "text": "Shopping for two weeks" },
+        { "day": "Tue", "text": "Walk, 30 min" },
+        { "day": "Wed", "text": "Meal for work, 10 min" },
+        { "day": "Thu", "text": "Off" },
+        { "day": "Fri", "text": "Home exercises, 15 min" },
+        { "day": "Sat", "text": "Cooking for the week" },
+        { "day": "Sun", "text": "Off" }
+      ],
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Hands prepare buckwheat and vegetables in a bowl in a home kitchen"
+      }
+    },
+    {
+      "title": "Movement during desk work",
+      "person": "Ewa, 38",
+      "start": "Works at a desk and has little time during the day.",
+      "agreed": "Short movement breaks every few hours and one training session a week at the studio.",
+      "week": "Movement breaks became part of the day, and training has a fixed slot in the calendar.",
+      "story": "Ewa spends most of her day at a desk and did not think of training as something realistic. We set short movement breaks tied to her working hours and one fixed session at the studio. The online plan adds exercises she does at home between sessions.",
+      "plan": [
+        { "day": "Mon", "text": "Movement break every 2 hours" },
+        { "day": "Tue", "text": "1:1 training, 6:00 pm" },
+        { "day": "Wed", "text": "Movement break, 5 min" },
+        { "day": "Thu", "text": "Walk, 30 min" },
+        { "day": "Fri", "text": "Home exercises, 10 min" },
+        { "day": "Sat", "text": "Off" },
+        { "day": "Sun", "text": "Off" }
+      ],
+      "image": {
+        "src": "/images/demo/online-training.webp",
+        "alt": "A woman unrolls an exercise mat at home with a laptop nearby"
+      }
+    },
+    {
+      "title": "Regularity after having a baby",
+      "person": "Monika, 33",
+      "start": "Returns to exercise after giving birth and has little free time.",
+      "agreed": "Training in short blocks, with a plan for days when things are harder.",
+      "week": "We moved workouts to the mornings, and the plan has a 20-minute version for days with the least time.",
+      "story": "Monika wanted to return to regular exercise, but each day looked different. Instead of one long workout, we use 20-minute blocks and an emergency plan for days without time. The weekly review covers what she managed to do, without judging the breaks.",
+      "plan": [
+        { "day": "Mon", "text": "Exercise, 20 min, morning" },
+        { "day": "Tue", "text": "Walk with the stroller, 25 min" },
+        { "day": "Wed", "text": "Emergency plan, 10 min" },
+        { "day": "Thu", "text": "Exercise, 20 min, morning" },
+        { "day": "Fri", "text": "Off" },
+        { "day": "Sat", "text": "Family walk" },
+        { "day": "Sun", "text": "Off" }
+      ],
+      "image": {
+        "src": "/images/demo/monthly-coaching.webp",
+        "alt": "A plan review at a small table with notes"
+      }
+    }
+  ],
+  "heroImage": {
+    "src": "/images/demo/progress-session.webp",
+    "alt": "Training conversation in the Pulse studio"
+  },
+  "cta": {
+    "label": "Book your first session",
+    "href": "/#first-session"
+  }
+}

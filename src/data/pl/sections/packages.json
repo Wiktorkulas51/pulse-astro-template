@@ -1,0 +1,111 @@
+{
+  "title": "Trzy pakiety, cena znana od razu.",
+  "items": [
+    {
+      "name": "Plan online",
+      "price": "249 zł",
+      "period": "za 4 tygodnie",
+      "meetings": "1 rozmowa wideo na start",
+      "contact": "Pytania na czacie w dni robocze",
+      "steps": [
+        {
+          "label": "Tydzień 1",
+          "kind": "session",
+          "text": "Rozmowa wideo i plan na 4 tygodnie"
+        },
+        {
+          "label": "Tydzień 2",
+          "kind": "self",
+          "text": "Ćwiczenia z instrukcjami i wskazówkami"
+        },
+        {
+          "label": "Tydzień 3",
+          "kind": "self",
+          "text": "Ćwiczenia, pytania na czacie"
+        },
+        {
+          "label": "Tydzień 4",
+          "kind": "self",
+          "text": "Omówienie i aktualizacja planu"
+        }
+      ],
+      "cta": {
+        "label": "Wybieram plan online",
+        "href": "/services/online-training/"
+      },
+      "featured": false
+    },
+    {
+      "name": "Miesiąc z Pulse",
+      "price": "760 zł",
+      "period": "za 4 tygodnie",
+      "meetings": "4 treningi 1:1 po 60 min",
+      "contact": "Kontakt między spotkaniami w dni robocze",
+      "steps": [
+        {
+          "label": "Tydzień 1",
+          "kind": "session",
+          "text": "Trening 1:1 i plan między spotkaniami"
+        },
+        {
+          "label": "Tydzień 2",
+          "kind": "session",
+          "text": "Trening 1:1 i omówienie tygodnia"
+        },
+        {
+          "label": "Tydzień 3",
+          "kind": "session",
+          "text": "Trening 1:1 i omówienie tygodnia"
+        },
+        {
+          "label": "Tydzień 4",
+          "kind": "session",
+          "text": "Trening 1:1 i omówienie miesiąca"
+        }
+      ],
+      "note": "Zmiana terminu bez kosztu do 24 godzin przed sesją.",
+      "cta": {
+        "label": "Zaczynam miesiąc",
+        "href": "/#first-session"
+      },
+      "featured": true,
+      "badge": "Najczęściej wybierany"
+    },
+    {
+      "name": "Konsultacja i jadłospis",
+      "price": "450 zł",
+      "period": "jednorazowo",
+      "meetings": "60 min z Michałem",
+      "contact": "Pytania o jadłospis w dni robocze",
+      "steps": [
+        {
+          "label": "Dzień 1",
+          "kind": "session",
+          "text": "Konsultacja dietetyczna 60 min"
+        },
+        {
+          "label": "Tydzień 1",
+          "kind": "self",
+          "text": "Jadłospis na 7 dni z listą zakupów"
+        },
+        {
+          "label": "Po tygodniu",
+          "kind": "self",
+          "text": "Jedna korekta preferencji"
+        }
+      ],
+      "cta": {
+        "label": "Wybieram konsultację",
+        "href": "/services/nutrition/"
+      },
+      "featured": false
+    }
+  ],
+  "singles": {
+    "text": "Pojedynczy trening 1:1 kosztuje 200 zł, w parze 280 zł za dwie osoby. Oba trwają 60 minut.",
+    "link": {
+      "label": "Porównaj wszystkie formy",
+      "href": "/services/"
+    }
+  }
+}

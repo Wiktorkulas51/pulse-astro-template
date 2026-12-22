@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Contact the Pulse studio in Warsaw | Pulse Training Studio",
+    "description": "Phone, email and address of the Pulse studio in Warsaw. Send a request or call, and we will help you choose a first step that fits your week."
+  },
+  "label": "Contact",
+  "tagline": "Pulse Training Studio in Warsaw.",
+  "title": "Start with a few words about your week.",
+  "lead": "A conversation helps choose the first step. Tell us when you are free and what you are looking for, and we will call back on a working day.",
+  "directions": {
+    "title": "Getting there",
+    "items": [
+      { "label": "Metro", "text": "Wierzbno, a 6 min walk from the studio." },
+      { "label": "Tram and bus", "text": "Stops along ul. Puławska, a few minutes' walk to the studio." },
+      { "label": "Car", "text": "Street parking, paid zone." }
+    ]
+  },
+  "scheduleSummary": {
+    "title": "The schedule at a glance",
+    "text": "Sessions and consultations are arranged from Monday to Saturday, within studio hours.",
+    "link": {
+      "label": "See the full schedule",
+      "href": "/#schedule"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/studio.webp",
+    "alt": "Interior of the Pulse studio in Warsaw"
+  },
+  "contactCard": {
+    "title": "Studio details",
+    "phone": "+48 22 418 27 60",
+    "email": "kontakt@pulsestudio-warszawa.pl",
+    "hours": "Mon to Fri 7:00 am to 9:00 pm, Sat 8:00 am to 2:00 pm",
+    "address": "ul. Puławska 112, 02-620 Warsaw"
+  }
+}

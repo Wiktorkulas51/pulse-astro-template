@@ -1,0 +1,84 @@
+---
+// Usługi: jedna tabela porównania wszystkich form współpracy zamiast kart, które powtarzałyby pakiety ze strony głównej.
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import PageHead from '@components/pulse/PageHead.astro';
+import NextStep from '@components/pulse/NextStep.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+type Row = { name: string; href: string; duration: string; scope: string; contact: string; forWhom: string; price: string };
+type ServicesPage = {
+  table?: { caption: string; columns: Record<'name' | 'scope' | 'contact' | 'forWhom' | 'price', string>; rows: Row[] };
+  pick?: { title: string; text: string; cta: { label: string; href: string } };
+  principles?: { title: string; items: { title: string; text: string }[] };
+};
+
+const { servicesPage } = getContent(getLocale(Astro));
+const page = servicesPage as typeof servicesPage & ServicesPage;
+const table = page.table;
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHead title={page.title} lead={page.lead} crumbs={[{ label: page.label }]} image={page.heroImage} />
+  {table && (
+    <section class="p-compare" aria-labelledby="compare-title">
+      <div class="p-wrap">
+        <h2 class="p-h2 p-compare__title" id="compare-title">{table.caption}</h2>
+        <table class="p-table">
+          <thead>
+            <tr>
+              <th scope="col">{table.columns.name}</th>
+              <th scope="col">{table.columns.scope}</th>
+              <th scope="col">{table.columns.contact}</th>
+              <th scope="col">{table.columns.forWhom}</th>
+              <th scope="col" class="p-table__price">{table.columns.price}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row) => (
+              <tr>
+                <th scope="row">
+                  <a href={row.href}>{row.name}</a>
+                  <span>{row.duration}</span>
+                </th>
+                <td data-label={table.columns.scope}>{row.scope}</td>
+                <td data-label={table.columns.contact}>{row.contact}</td>
+                <td data-label={table.columns.forWhom}>{row.forWhom}</td>
+                <td class="p-table__price" data-label={table.columns.price}>{row.price}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+  {page.sections.length > 0 && (
+    <section class="p-details" aria-label={page.label}>
+      <div class="p-wrap p-details__list">
+        {page.sections.map((block) => (
+          <article class="p-detail">
+            <h2 class="p-detail__title">{block.heading}</h2>
+            <p class="p-detail__body">{block.body}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+  {page.principles && (
+    <section class="p-principles" aria-labelledby="choose-title">
+      <div class="p-wrap p-principles__grid">
+        <h2 class="p-h2" id="choose-title">{page.principles.title}</h2>
+        {page.principles.items.map((item) => (
+          <div class="p-principle">
+            <h3 class="p-principle__title">{item.title}</h3>
+            <p class="p-principle__text">{item.text}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+  {page.pick && (
+    <NextStep title={page.pick.title} text={page.pick.text} primary={page.pick.cta} />
+  )}
+</Layout>

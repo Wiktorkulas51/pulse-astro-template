@@ -1,0 +1,18 @@
+{
+  "title": "Od pierwszej rozmowy do własnego rytmu.",
+  "description": "Tak wygląda współpraca z Pulse. Zgłoszenie z formularza nie jest rezerwacją, a termin potwierdzamy telefonicznie albo mailem.",
+  "steps": [
+    {
+      "title": "Poznajemy Twój punkt startu",
+      "description": "Rozmawiamy o celu, dotychczasowym ruchu, preferencjach i dostępnych godzinach. Nie musisz być w formie."
+    },
+    {
+      "title": "Ustalamy plan i koszt",
+      "description": "Wybieramy formę zajęć, częstotliwość i zakres wsparcia. Przed startem znasz cenę brutto i zasady zmiany terminu."
+    },
+    {
+      "title": "Ćwiczymy i sprawdzamy, co działa",
+      "description": "Uczysz się ćwiczeń, a plan dopasowujemy do Twoich odczuć. Liczą się regularność i wykonalne kroki, bez obietnic wyniku w określonym terminie."
+    }
+  ]
+}

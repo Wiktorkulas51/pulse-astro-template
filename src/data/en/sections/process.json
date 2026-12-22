@@ -1,0 +1,18 @@
+{
+  "title": "From a first conversation to your own rhythm.",
+  "description": "This is how working with Pulse goes. Sending the form does not make a booking; we confirm the time by phone or email.",
+  "steps": [
+    {
+      "title": "We learn where you are starting",
+      "description": "We talk about your goal, recent activity, preferences and available time. You do not need to be fit before you begin."
+    },
+    {
+      "title": "We agree on a plan and price",
+      "description": "We choose the session format, frequency and level of support. Before you start, you know the gross price and the rules for rescheduling."
+    },
+    {
+      "title": "We train and review what works",
+      "description": "You learn the exercises and we adjust the plan to how you feel. The focus is consistency and manageable steps, with no promised result by a set date."
+    }
+  ]
+}

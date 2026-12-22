@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Kontakt | Pulse Studio Treningu",
+    "description": "Telefon, e-mail i adres studia Pulse w Warszawie. Wyślij zgłoszenie albo zadzwoń, a dobierzemy pierwszy krok."
+  },
+  "label": "Kontakt",
+  "tagline": "Pulse Studio Treningu w Warszawie.",
+  "title": "Najpierw kilka słów o Twoim tygodniu.",
+  "lead": "Rozmowa pomoże dobrać pierwszy krok. Napisz, kiedy masz czas i czego szukasz, a oddzwonimy w ciągu dnia roboczego.",
+  "directions": {
+    "title": "Dojazd",
+    "items": [
+      { "label": "Metro", "text": "Wierzbno, 6 min pieszo od studia." },
+      { "label": "Tramwaj i autobus", "text": "Przystanki przy ul. Puławskiej, kilka minut pieszo do studia." },
+      { "label": "Samochód", "text": "Parking na ulicy, strefa płatna." }
+    ]
+  },
+  "scheduleSummary": {
+    "title": "Grafik w skrócie",
+    "text": "Treningi i konsultacje ustalamy od poniedziałku do soboty, w godzinach pracy studia.",
+    "link": {
+      "label": "Zobacz cały grafik",
+      "href": "/#schedule"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/studio.webp",
+    "alt": "Wnętrze studia Pulse w Warszawie"
+  },
+  "contactCard": {
+    "title": "Dane studia",
+    "phone": "+48 22 418 27 60",
+    "email": "kontakt@pulsestudio-warszawa.pl",
+    "hours": "Pon. do pt. 7:00 do 21:00, sob. 8:00 do 14:00",
+    "address": "ul. Puławska 112, 02-620 Warszawa"
+  }
+}

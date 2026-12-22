@@ -1,0 +1,60 @@
+{
+  "submitLabel": "Wyślij zgłoszenie",
+  "submittingLabel": "Wysyłanie...",
+  "loadingTitle": "Wysyłamy zgłoszenie",
+  "loadingMessage": "To potrwa chwilę.",
+  "successTitle": "Dziękujemy, zgłoszenie dotarło.",
+  "errorTitle": "Nie udało się wysłać",
+  "resetLabel": "Wyślij kolejne zgłoszenie",
+  "retryLabel": "Spróbuj ponownie",
+  "successMessage": "Oddzwonimy w ciągu dnia roboczego, żeby potwierdzić termin.",
+  "errorMessage": "Nie udało się wysłać zgłoszenia. Spróbuj ponownie za chwilę albo zadzwoń do studia.",
+  "networkError": "Brak połączenia z serwerem. Sprawdź internet i spróbuj ponownie.",
+  "privacyNote": "Nie wpisuj danych o zdrowiu. O zdrowiu porozmawiamy na pierwszym spotkaniu.",
+  "privacyLinkLabel": "polityką prywatności",
+  "privacyHref": "/privacy-policy/",
+  "heading": "Zgłoś się na pierwszy trening",
+  "intro": "Podaj kilka informacji, a oddzwonimy, żeby ustalić termin.",
+  "rodoConsent": "Wysyłając formularz, potwierdzasz zapoznanie się z",
+  "endpoint": "",
+  "serviceField": {
+    "name": "service",
+    "label": "Czego szukasz?",
+    "placeholder": "Wybierz rodzaj wsparcia",
+    "otherOption": "Jeszcze nie wiem"
+  },
+  "defaultFields": [
+    {
+      "name": "name",
+      "label": "Imię",
+      "type": "text",
+      "required": true,
+      "placeholder": "np. Kasia",
+      "autoComplete": "given-name"
+    },
+    {
+      "name": "phone",
+      "label": "Telefon (opcjonalnie)",
+      "type": "tel",
+      "required": false,
+      "placeholder": "np. 500 000 000",
+      "autoComplete": "tel"
+    },
+    {
+      "name": "email",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "placeholder": "np. kasia@poczta.pl",
+      "autoComplete": "email"
+    },
+    {
+      "name": "message",
+      "label": "Od czego chcesz zacząć?",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "Na przykład: wracam do ruchu i szukam dwóch treningów w tygodniu po pracy. Nie podawaj danych o zdrowiu.",
+      "rows": 5
+    }
+  ]
+}

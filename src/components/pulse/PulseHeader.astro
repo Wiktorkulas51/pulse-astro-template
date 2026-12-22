@@ -1,0 +1,35 @@
+---
+// Nagłówek bez własnego paska: to samo tło co strona. Chowa się przy przewijaniu w dół (scripts/pulse.ts).
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import LanguageSwitcher from '@components/ui/molecules/Navbar/shared/LanguageSwitcher.astro';
+
+const locale = getLocale(Astro);
+const { header, company } = getContent(locale);
+const menu = (header as { menu?: Record<string, string> }).menu ?? {};
+const currentPath = Astro.url.pathname;
+---
+
+<a class="sr-only focus:not-sr-only" href="#main-content">{locale === 'pl' ? 'Przejdź do treści' : 'Skip to content'}</a>
+<header class="p-header" data-pulse-header>
+  <div class="p-wrap p-header__inner">
+    <a class="p-logo" href={routePath('home', locale)} aria-label={company.fullName}>
+      <span class="p-logo__word">PULSE</span>
+    </a>
+    <nav class="p-nav" aria-label={header.aria.navMain}>
+      {header.items.map((item) => (
+        <a href={item.href} aria-current={currentPath === item.href ? 'page' : undefined}>{item.label}</a>
+      ))}
+    </nav>
+    <div class="p-header__tools">
+      <div class="p-header__lang"><LanguageSwitcher /></div>
+      <a class="p-btn p-header__cta" href={header.cta.href}>{header.cta.label}</a>
+      <a class="p-header__schedule" href={menu.scheduleHref ?? header.items[0]?.href}>{menu.scheduleLabel ?? header.items[0]?.label}</a>
+      <button class="p-menu-btn" type="button" data-navbar-toggle aria-expanded="false" aria-controls="site-nav-drawer" aria-label={header.aria.menuOpen}>
+        <span>{menu.label ?? 'Menu'}</span>
+        <span class="p-menu-btn__bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>

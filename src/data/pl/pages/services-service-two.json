@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Trening online | Pulse Studio Treningu",
+    "description": "Plan treningowy online Pulse: cztery tygodnie ćwiczeń za 249 zł brutto albo opieka online za 399 zł brutto na 4 tygodnie."
+  },
+  "label": "Trening online",
+  "tagline": "Pulse Studio Treningu w Warszawie.",
+  "title": "Twój plan. Twoje miejsce na trening.",
+  "lead": "W domu, w podróży albo na siłowni. Anna układa plan wokół dostępnego sprzętu, czasu i doświadczenia, z jasnym opisem ćwiczeń.",
+  "facts": [
+    { "label": "Czas trwania", "value": "4 tygodnie" },
+    { "label": "Cena", "value": "od 249 zł" },
+    { "label": "Kontakt", "value": "w dni robocze" }
+  ],
+  "options": {
+    "title": "Plan czy opieka?",
+    "items": [
+      {
+        "name": "Plan online",
+        "price": "249 zł",
+        "period": "za 4 tygodnie",
+        "points": [
+          "Plan ćwiczeń na 4 tygodnie",
+          "Instrukcje i wskazówki techniczne",
+          "Jedna aktualizacja po omówieniu"
+        ]
+      },
+      {
+        "name": "Opieka online",
+        "price": "399 zł",
+        "period": "za 4 tygodnie",
+        "points": [
+          "Plan i cztery cotygodniowe omówienia",
+          "Zmiany ćwiczeń w trakcie pakietu",
+          "Bez automatycznego odnawiania"
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "title": "Jak wygląda plan i opieka",
+    "items": [
+      {
+        "time": "Dzień 1",
+        "title": "Rozmowa wstępna",
+        "text": "Do 30 minut ustalacie cel, czas w tygodniu i sprzęt. Od razu wiesz, co znajdzie się w planie."
+      },
+      {
+        "time": "Dzień 2 do 3",
+        "title": "Plan na 4 tygodnie",
+        "text": "Anna układa ćwiczenia pod Twój sprzęt i czas, z instrukcją przy każdym ruchu."
+      },
+      {
+        "time": "Tydzień 1",
+        "title": "Pierwsze ćwiczenia",
+        "text": "Pytania wysyłasz w dni robocze i dostajesz odpowiedź do dwóch dni roboczych."
+      },
+      {
+        "time": "Tydzień 4",
+        "title": "Omówienie i dalszy krok",
+        "text": "Ustalacie, czy kolejny plan, zmiana obciążenia, czy przerwa. W opiece omówienia odbywają się co tydzień."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kanał i godziny kontaktu",
+      "body": "Pytania o plan wysyłasz w dni robocze, a odpowiedź dostajesz do dwóch dni roboczych. Nie prowadzimy czatu całą dobę, więc sprawy pilne zgłaszaj w godzinach pracy studia, od 7:00 do 21:00."
+    },
+    {
+      "heading": "Jak wyglądają korekty",
+      "body": "Co tydzień sprawdzamy, co udało się wykonać i które ćwiczenia sprawiają trudność. W opiece zmiany wprowadzamy przy każdym omówieniu, a w planie online jedna aktualizacja po omówieniu.",
+      "image": {
+        "src": "/images/demo/monthly-coaching.webp",
+        "alt": "Omówienie planu tygodnia przy stoliku z notatkami"
+      }
+    },
+    {
+      "heading": "Sprzęt w domu",
+      "body": "Plan dopasowujemy do tego, co masz: hantle, gumy, krzesło albo tylko własną masę ciała. Nie musisz kupować sprzętu przed startem, a jeśli warto coś dokupić, napiszemy to wprost."
+    }
+  ],
+  "next": {
+    "title": "Zacznij od jednego terminu.",
+    "text": "Wybierz wolną godzinę w grafiku, a plan ułożymy po pierwszej rozmowie.",
+    "primary": {
+      "label": "Wybierz termin z grafiku",
+      "href": "/#schedule"
+    },
+    "secondary": {
+      "label": "Porównaj wszystkie formy",
+      "href": "/services/"
+    }
+  },
+  "heroImage": {
+    "src": "/images/demo/online-training.webp",
+    "alt": "Kobieta rozkłada matę do ćwiczeń w domu, w tle laptop"
+  },
+  "cta": {
+    "label": "Umów pierwszy trening",
+    "href": "/#first-session"
+  }
+}

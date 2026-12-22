@@ -1,0 +1,26 @@
+---
+// Team: H2 spans the grid in one line, so both names start on the same row without measuring.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+const { team } = getContent(getLocale(Astro));
+---
+
+<section class="p-team p-light-scope" id="team" aria-labelledby="team-title">
+  <div class="p-wrap p-team__grid">
+    <h2 class="p-h2 p-team__title" id="team-title">{team.title}</h2>
+    {team.members.map((member, index) => (
+      <article class="p-member">
+        <figure class="p-member__photo"><img src={member.image.src} alt={member.image.alt} loading="lazy" decoding="async" /></figure>
+        <div class="p-member__text">
+          <h3 class="p-member__name">{member.name}</h3>
+          <p class="p-member__role">{member.role}</p>
+          <p class="p-member__bio">{member.bio}</p>
+          <p class="p-member__principle">{member.principle}</p>
+          <ul class="p-member__topics">{member.topics.map((topic) => <li>{topic}</li>)}</ul>
+          {index === team.members.length - 1 && <p><a class="p-link" href={team.link.href}>{team.link.label}</a></p>}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

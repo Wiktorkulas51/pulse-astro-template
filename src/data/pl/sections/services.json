@@ -1,0 +1,77 @@
+{
+  "title": "Wybierz, jak chcesz zacząć.",
+  "description": "Na miejscu, w parze albo online. Ceny brutto w PLN, bez zapisów i płatności na stronie.",
+  "link": {
+    "label": "Cała oferta i ceny",
+    "href": "/services/"
+  },
+  "ticker": [
+    { "label": "Trening 1:1", "href": "/services/personal-training/", "price": "200 zł" },
+    { "label": "W parach", "href": "/services/personal-training/", "price": "280 zł" },
+    { "label": "Plan online", "href": "/services/online-training/", "price": "od 249 zł" },
+    { "label": "Dietetyka", "href": "/services/nutrition/", "price": "od 220 zł" },
+    { "label": "Miesiąc z Pulse", "href": "/#packages", "price": "760 zł" }
+  ],
+  "items": [
+    {
+      "title": "Trening personalny 1:1",
+      "description": "60 minut z Anną: technika, ćwiczenia i obciążenie dobrane do Twojego punktu startu. Cena: 200 zł brutto za sesję.",
+      "href": "/services/personal-training/",
+      "image": {
+        "src": "/images/demo/personal-training.webp",
+        "alt": "Trenerka Anna obserwuje kobietę wykonującą przysiad z lekkim odważnikiem",
+        "placeholder": "Kadr: trening 1:1 w studiu"
+      }
+    },
+    {
+      "title": "Trening w parze",
+      "description": "Wspólny termin, osobne dopasowanie ćwiczeń. 60 minut dla dwóch osób. Cena: 280 zł brutto za parę, czyli 140 zł na osobę.",
+      "href": "/services/personal-training/",
+      "image": {
+        "src": "/images/demo/partner-training.webp",
+        "alt": "Dwie osoby ćwiczą w studiu pod opieką trenerki",
+        "placeholder": "Kadr: trening w parze"
+      }
+    },
+    {
+      "title": "Plan treningowy online",
+      "description": "Plan na 4 tygodnie do domu lub na siłownię, instrukcje i jedna aktualizacja po omówieniu. Cena: 249 zł brutto.",
+      "href": "/services/online-training/",
+      "image": {
+        "src": "/images/demo/online-training.webp",
+        "alt": "Kobieta rozkłada matę do ćwiczeń w domu, w tle laptop",
+        "placeholder": "Kadr: plan treningowy w domu"
+      }
+    },
+    {
+      "title": "Konsultacja dietetyczna",
+      "description": "60 minut z Michałem o posiłkach, rytmie dnia i zmianach, które chcesz wprowadzić. Cena: 220 zł brutto.",
+      "href": "/services/nutrition/",
+      "image": {
+        "src": "/images/demo/nutrition-consultation.webp",
+        "alt": "Dietetyk Michał rozmawia o codziennych posiłkach przy stole",
+        "placeholder": "Kadr: konsultacja przy stole"
+      }
+    },
+    {
+      "title": "Jadłospis na Twój tydzień",
+      "description": "Siedmiodniowy jadłospis, lista zakupów i jedna korekta preferencji. Cena: 250 zł brutto; konsultacja osobno.",
+      "href": "/services/nutrition/",
+      "image": {
+        "src": "/images/demo/meal-plan.webp",
+        "alt": "Dłonie układają kaszę i warzywa w misce w domowej kuchni",
+        "placeholder": "Kadr: posiłki w domowej kuchni"
+      }
+    },
+    {
+      "title": "Miesiąc z Pulse",
+      "description": "4 treningi 1:1 po 60 minut, plan między spotkaniami i cotygodniowe omówienie. Cena: 760 zł brutto za 4 tygodnie, bez dietetyki.",
+      "href": "/services/personal-training/",
+      "image": {
+        "src": "/images/demo/monthly-coaching.webp",
+        "alt": "Anna omawia z osobą ćwiczącą plan kolejnych spotkań",
+        "placeholder": "Kadr: omówienie planu miesięcznego"
+      }
+    }
+  ]
+}
